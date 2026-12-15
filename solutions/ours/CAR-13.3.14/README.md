@@ -1,5 +1,7 @@
 # CAR-13.3.14: Maximum number of affine derivatives
 
+**Proof write-up and reconstruction: Luis Noguera, Cryptography Open Problems.**
+
 **Answer.** For even $n\geq 6$, a nonquadratic bent Boolean function has at most $2^{n-3}$ distinct affine derivatives, and the bound is attained. The zero direction is included, as in the statement's vector-space convention. More generally, for each $3\leq d\leq n/2$, the maximum at algebraic degree exactly $d$ is $2^{n-d}$.
 
 [Original question, §13.3 item 14 (PDF p. 517)](https://www.math.univ-paris13.fr/~carlet/book-fcts-Bool-vect-crypt-codes.pdf#page=517).

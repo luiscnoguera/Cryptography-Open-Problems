@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 2 |
+| ✅ Project solutions | 3 |
 | 🔁 Partial or model-specific | 1 |
-| ⬜ To review or work on | 78 |
+| ⬜ To review or work on | 77 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -116,7 +116,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 70. ⬜ **General primary constructions of uniform threshold implementations.** `CAR-13.7.4`
 71. ⬜ **Broader secondary constructions of uniform threshold implementations.** `CAR-13.7.5`
 72. ⬜ **Nonquadratic bent functions affine on every intermediate Hamming slice.** `CAR-13.7.6`
-73. ⬜ **Exact exponent and asymptotic comparison for the weight-restricted immunity bound.** `CAR-13.7.7`
+73. ✅ **Exact exponent and asymptotic comparison for the weight-restricted immunity bound.** `CAR-13.7.7` · [Project proof](solutions/ours/CAR-13.7.7/README.md)
 74. ⬜ **Minimum input dimension at specified immunity and resiliency.** `CAR-13.7.9`
 75. ⬜ **Improve the algebraic immunity upper bound for resilient functions.** `CAR-13.7.10`
 76. ⬜ **A Hamming-distance version of inverse Gowers theory in characteristic two.** `CAR-13.7.11`
@@ -145,6 +145,7 @@ The first intake source for this area is [Gerhard Frey's *Isogenies in Theory an
 
 - [Known answers in the literature](solutions/literature/README.md)
 - [Project solutions](solutions/ours/README.md)
+- [Authorship and credits](CREDITS.md)
 
 ## Lean 4
 

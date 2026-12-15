@@ -9,6 +9,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 - `CAR-13.4.3`: rotation checkpoint. For symmetric sign values by input weight, fixing three coordinates leaves four binomial-weighted balance equations, indexed by the number of ones fixed. Their only affine solutions for $n>3$ are parity and its complement; excluding all other sign vectors for every $n$ remains unresolved here. [Canteaut and Videau, Proposition 10](https://www.rocq.inria.fr/secret/Anne.Canteaut/Publications/Canteaut_Videau05.pdf#page=6) already treats dimensions through 128, so a smaller enumeration is not progress.
 - `CAR-13.3.18`: the first derivative in a nonzero direction descends to the quotient by that direction. If every independent second derivative is balanced, each descended function is bent. Thus only odd dimensions are candidates. This does not settle existence in odd dimension; [Carlet et al.](https://doi.org/10.3934/amc.2017061) address further restrictions. Leave the item pending.
 
+- `CAR-13.3.19`: no nonquadratic witness found in the two smallest norm-lift searches ($n=6,8$); a finite negative search does not resolve existence. Rotated to the binomial cutoff `CAR-13.7.7`, now answered.
+
 ## Finite witnesses and identities
 
 Start with an exact finite construction, formula, or small algebraic equivalence.
@@ -61,9 +63,8 @@ Work within the exact parameter range; a small instance alone does not settle a 
 | 37 | `CAR-13.6.20` | Dimension pairs attaining Nyberg's bound |
 | 38 | `CAR-13.6.21` | Infinite families of componentwise Walsh-uniform 4-uniform functions |
 | 39 | `CAR-13.6.22` | Classify APN maps given by pairs of equal-degree bivariate homogeneous polynomials |
-| 40 | `CAR-13.7.7` | Exact exponent and asymptotic comparison for the weight-restricted immunity bound |
-| 41 | `CAR-13.7.9` | Minimum input dimension at specified immunity and resiliency |
-| 42 | `CAR-13.7.10` | Improve the algebraic immunity upper bound for resilient functions |
+| 40 | `CAR-13.7.9` | Minimum input dimension at specified immunity and resiliency |
+| 41 | `CAR-13.7.10` | Improve the algebraic immunity upper bound for resilient functions |
 
 ## Open-ended families and classification
 
@@ -71,31 +72,31 @@ Prefer a specific lemma or a rigorous counterexample over a broad search.
 
 | Order | Source ID | Problem |
 |---:|---|---|
-| 43 | `CAR-13.1.2` | Period formulas for nonlinear feedback shift registers |
-| 44 | `CAR-13.2.2` | Coset leaders of the first-order Reed–Muller code |
-| 45 | `CAR-13.2.4` | Possible weights and weight distribution of third-order Reed–Muller |
-| 46 | `CAR-13.2.5` | Classification by divisibility of the Walsh spectrum |
-| 47 | `CAR-13.2.7` | Optimal nonlinearity in odd dimension, including nine variables |
-| 48 | `CAR-13.2.8` | Optimal nonlinearity for balanced functions and Dobbertin's conjecture |
-| 49 | `CAR-13.2.9` | Better nonlinearity bounds for vectorial functions in the two specified dimension ranges |
-| 50 | `CAR-13.3.1` | Classify cubic bent functions and extend the classification to plateaued functions |
-| 51 | `CAR-13.3.2` | Lower bounds on counts of bent and plateaued functions |
-| 52 | `CAR-13.3.4` | Upper bounds on counts of bent and plateaued functions |
-| 53 | `CAR-13.3.8` | Constructive description of the partial-spread class |
-| 54 | `CAR-13.3.9` | Size of the partial-spread class and prevalence of its full-spread subclass |
-| 55 | `CAR-13.3.15` | Codes with Kerdock parameters outside the specified Reed–Muller equivalence class |
-| 56 | `CAR-13.3.16` | General constructions of bent vectorial functions |
-| 57 | `CAR-13.3.17` | Hyper-bent functions outside the specified partial-spread EA class in more than four variables |
-| 58 | `CAR-13.6.1` | Can a square vectorial function in even dimension exceed the specified nonlinearity threshold? |
-| 59 | `CAR-13.6.3` | New CCZ classes of APN functions from algebraic normal forms |
-| 60 | `CAR-13.6.4` | New APN power exponents or proof of completeness |
-| 61 | `CAR-13.6.5` | Infinite families combining APN with low nonlinearity |
-| 62 | `CAR-13.6.9` | AB examples outside the CCZ classes of both power and quadratic functions |
-| 63 | `CAR-13.6.10` | Infinite APN and AB families outside the CCZ classes of both power and quadratic functions |
-| 64 | `CAR-13.6.16` | APN permutations in even dimension at least eight |
-| 65 | `CAR-13.6.17` | Constructions connecting APN or AB functions with perfect nonlinear functions |
-| 66 | `CAR-13.6.18` | Classification of APN functions, extended Walsh spectra or nonlinearities |
-| 67 | `CAR-13.7.11` | A Hamming-distance version of inverse Gowers theory in characteristic two |
+| 42 | `CAR-13.1.2` | Period formulas for nonlinear feedback shift registers |
+| 43 | `CAR-13.2.2` | Coset leaders of the first-order Reed–Muller code |
+| 44 | `CAR-13.2.4` | Possible weights and weight distribution of third-order Reed–Muller |
+| 45 | `CAR-13.2.5` | Classification by divisibility of the Walsh spectrum |
+| 46 | `CAR-13.2.7` | Optimal nonlinearity in odd dimension, including nine variables |
+| 47 | `CAR-13.2.8` | Optimal nonlinearity for balanced functions and Dobbertin's conjecture |
+| 48 | `CAR-13.2.9` | Better nonlinearity bounds for vectorial functions in the two specified dimension ranges |
+| 49 | `CAR-13.3.1` | Classify cubic bent functions and extend the classification to plateaued functions |
+| 50 | `CAR-13.3.2` | Lower bounds on counts of bent and plateaued functions |
+| 51 | `CAR-13.3.4` | Upper bounds on counts of bent and plateaued functions |
+| 52 | `CAR-13.3.8` | Constructive description of the partial-spread class |
+| 53 | `CAR-13.3.9` | Size of the partial-spread class and prevalence of its full-spread subclass |
+| 54 | `CAR-13.3.15` | Codes with Kerdock parameters outside the specified Reed–Muller equivalence class |
+| 55 | `CAR-13.3.16` | General constructions of bent vectorial functions |
+| 56 | `CAR-13.3.17` | Hyper-bent functions outside the specified partial-spread EA class in more than four variables |
+| 57 | `CAR-13.6.1` | Can a square vectorial function in even dimension exceed the specified nonlinearity threshold? |
+| 58 | `CAR-13.6.3` | New CCZ classes of APN functions from algebraic normal forms |
+| 59 | `CAR-13.6.4` | New APN power exponents or proof of completeness |
+| 60 | `CAR-13.6.5` | Infinite families combining APN with low nonlinearity |
+| 61 | `CAR-13.6.9` | AB examples outside the CCZ classes of both power and quadratic functions |
+| 62 | `CAR-13.6.10` | Infinite APN and AB families outside the CCZ classes of both power and quadratic functions |
+| 63 | `CAR-13.6.16` | APN permutations in even dimension at least eight |
+| 64 | `CAR-13.6.17` | Constructions connecting APN or AB functions with perfect nonlinear functions |
+| 65 | `CAR-13.6.18` | Classification of APN functions, extended Walsh spectra or nonlinearities |
+| 66 | `CAR-13.7.11` | A Hamming-distance version of inverse Gowers theory in characteristic two |
 
 ## Later: implementations and foundations
 
@@ -103,18 +104,18 @@ Review exact models, assumptions, and known barriers before attempting general r
 
 | Order | Source ID | Problem |
 |---:|---|---|
-| 68 | `CAR-13.5.4` | Efficient functions with good algebraic immunity, fast algebraic immunity and nonlinearity |
-| 69 | `CAR-13.7.1` | Classify functions admitting uniform higher-order threshold implementations |
-| 70 | `CAR-13.7.2` | Uniform order n−1 threshold implementation of finite-field inversion |
-| 71 | `CAR-13.7.3` | Uniform threshold implementations of the specified order for AB functions |
-| 72 | `CAR-13.7.4` | General primary constructions of uniform threshold implementations |
-| 73 | `CAR-13.7.5` | Broader secondary constructions of uniform threshold implementations |
-| 74 | `SIM15-06` | Near-quadratic parallel amortized space-time lower bound for scrypt |
-| 75 | `SIM15-04` | Interactive proofs for deterministic time-space computations with the specified resource bounds |
-| 76 | `SIM15-08` | Do statistical and perfect zero-knowledge classes coincide? |
-| 77 | `SIM15-01` | Derive one-way permutations from worst-case lattice hardness |
-| 78 | `SIM15-03` | Indistinguishability obfuscation from LWE alone |
-| 79 | `SIM15-07` | A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms |
+| 67 | `CAR-13.5.4` | Efficient functions with good algebraic immunity, fast algebraic immunity and nonlinearity |
+| 68 | `CAR-13.7.1` | Classify functions admitting uniform higher-order threshold implementations |
+| 69 | `CAR-13.7.2` | Uniform order n−1 threshold implementation of finite-field inversion |
+| 70 | `CAR-13.7.3` | Uniform threshold implementations of the specified order for AB functions |
+| 71 | `CAR-13.7.4` | General primary constructions of uniform threshold implementations |
+| 72 | `CAR-13.7.5` | Broader secondary constructions of uniform threshold implementations |
+| 73 | `SIM15-06` | Near-quadratic parallel amortized space-time lower bound for scrypt |
+| 74 | `SIM15-04` | Interactive proofs for deterministic time-space computations with the specified resource bounds |
+| 75 | `SIM15-08` | Do statistical and perfect zero-knowledge classes coincide? |
+| 76 | `SIM15-01` | Derive one-way permutations from worst-case lattice hardness |
+| 77 | `SIM15-03` | Indistinguishability obfuscation from LWE alone |
+| 78 | `SIM15-07` | A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms |
 
 ## Already answered
 
@@ -126,3 +127,4 @@ Not part of the active queue. See the [project proofs](../solutions/ours/README.
 | — | `SIM15-02` | Noninteractive zero-knowledge proofs for NP from plain LWE |
 | — | `CAR-13.3.14` | Maximum number of affine derivatives of a nonquadratic bent function |
 | — | `CAR-13.2.3` | Counts of balanced quadratic functions and weights in the dual of second-order Reed–Muller |
+| — | `CAR-13.7.7` | Exact exponent and asymptotic comparison for the weight-restricted immunity bound |

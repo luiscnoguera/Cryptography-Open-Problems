@@ -1,5 +1,7 @@
 # CAR-13.2.3: Balanced quadratic counts and the dual weight distribution
 
+**Proof write-up and reconstruction: Luis Noguera, Cryptography Open Problems.**
+
 [Original question, §13.2 item 3 (PDF p. 515)](https://www.math.univ-paris13.fr/~carlet/book-fcts-Bool-vect-crypt-codes.pdf#page=515).
 
 Let $N=2^n$. For $0\leq r\leq \lfloor n/2\rfloor$ put
