@@ -16,6 +16,10 @@ My research catalog for mathematical cryptography and its connections with algeb
 
 The starting corpus is [Claude Carlet's Chapter 13](https://doi.org/10.1017/9781108606806.015) (using the [author's numbered draft](https://www.math.univ-paris13.fr/~carlet/book-fcts-Bool-vect-crypt-codes.pdf)) and the [Simons Institute's 2015 list](https://simons.berkeley.edu/open-problems-cryptography-summer-2015). Each numbered source item counts once, even when it has several clauses. Of 86 numbered source items, three are outside this mathematical research scope. See the [full ledger](catalog/problems.tsv) and [scope notes](catalog/README.md).
 
+## Where to start
+
+The [research queue](catalog/RESEARCH-QUEUE.md) starts with short, checkable attempts and works up to broader questions. If two distinct approaches hit the same obstacle, I record it and move on.
+
 ## Problem catalog
 
 The source IDs point to the original numbering. These are short descriptions; read the source before using an entry as a formal statement.
@@ -145,3 +149,4 @@ The first intake source for this area is [Gerhard Frey's *Isogenies in Theory an
 ## Lean 4
 
 Install [Elan](https://lean-lang.org/install/manual/), then run `lake build` at the repository root. The pinned toolchain is in `lean-toolchain`. Run `python3 scripts/check_catalog.py` to verify that the README and ledger agree. The initial Lean module checks a general fact about information loss under a map; it is not counted as a solution to a catalog entry.
+
