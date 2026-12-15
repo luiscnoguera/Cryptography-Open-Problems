@@ -18,7 +18,7 @@ The starting corpus is [Claude Carlet's Chapter 13](https://doi.org/10.1017/9781
 
 ## Problem catalog
 
-The labels in parentheses point to the original numbering. These are short descriptions; read the source before using an entry as a formal statement.
+The source IDs point to the original numbering. These are short descriptions; read the source before using an entry as a formal statement.
 
 ### Cryptographic functions
 
@@ -122,16 +122,16 @@ The labels in parentheses point to the original numbering. These are short descr
 77. ⬜ **Derive one-way permutations from worst-case lattice hardness.** `SIM15-01`
 78. ✅ **Noninteractive zero-knowledge proofs for NP from plain LWE.** `SIM15-02` · [Published answer](https://eprint.iacr.org/2019/158)
 79. ⬜ **Indistinguishability obfuscation from LWE alone.** `SIM15-03`
-83. ⬜ **Do statistical and perfect zero-knowledge classes coincide?.** `SIM15-08`
+80. ⬜ **Do statistical and perfect zero-knowledge classes coincide?.** `SIM15-08`
 
 ### Computational complexity and memory hardness
 
-80. ⬜ **Interactive proofs for deterministic time-space computations with the specified resource bounds.** `SIM15-04`
-81. 🟨 **Near-quadratic parallel amortized space-time lower bound for scrypt.** `SIM15-06` · [Model-specific answer](https://iacr.org/archive/eurocrypt2017/10210233/10210233.pdf)
+81. ⬜ **Interactive proofs for deterministic time-space computations with the specified resource bounds.** `SIM15-04`
+82. 🟨 **Near-quadratic parallel amortized space-time lower bound for scrypt.** `SIM15-06` · [Model-specific answer](https://iacr.org/archive/eurocrypt2017/10210233/10210233.pdf)
 
 ### Algebraic cryptography and multilinear maps
 
-82. ⬜ **A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms.** `SIM15-07`
+83. ⬜ **A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms.** `SIM15-07`
 
 ### Elliptic curves and isogenies
 
