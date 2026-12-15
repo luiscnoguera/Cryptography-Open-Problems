@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 0 |
+| ✅ Project solutions | 2 |
 | 🔁 Partial or model-specific | 1 |
-| ⬜ To review or work on | 80 |
+| ⬜ To review or work on | 78 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -32,7 +32,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 2. ⬜ **Minimum numerical degree for Boolean functions that depend on every input.** `CAR-13.2.1`
 3. ⬜ **Coset leaders of the first-order Reed–Muller code.** `CAR-13.2.2`
-4. ⬜ **Counts of balanced quadratic functions and weights in the dual of second-order Reed–Muller.** `CAR-13.2.3`
+4. ✅ **Counts of balanced quadratic functions and weights in the dual of second-order Reed–Muller.** `CAR-13.2.3` · [Project proof](solutions/ours/CAR-13.2.3/README.md)
 5. ⬜ **Possible weights and weight distribution of third-order Reed–Muller.** `CAR-13.2.4`
 6. ⬜ **Classification by divisibility of the Walsh spectrum.** `CAR-13.2.5`
 7. ⬜ **Secondary constructions using numerical normal forms.** `CAR-13.2.6`
@@ -57,7 +57,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 23. ⬜ **Weak normality of the specified Kasami bent functions.** `CAR-13.3.11`
 24. ⬜ **Univariate descriptions of Niho bent functions from Subiaco and Adelaide o-polynomials.** `CAR-13.3.12`
 25. ⬜ **Duals of the specified first and third Niho bent constructions.** `CAR-13.3.13`
-26. ⬜ **Maximum number of affine derivatives of a nonquadratic bent function.** `CAR-13.3.14`
+26. ✅ **Maximum number of affine derivatives of a nonquadratic bent function.** `CAR-13.3.14` · [Project proof](solutions/ours/CAR-13.3.14/README.md)
 27. ⬜ **Codes with Kerdock parameters outside the specified Reed–Muller equivalence class.** `CAR-13.3.15`
 28. ⬜ **General constructions of bent vectorial functions.** `CAR-13.3.16`
 29. ⬜ **Hyper-bent functions outside the specified partial-spread EA class in more than four variables.** `CAR-13.3.17`
