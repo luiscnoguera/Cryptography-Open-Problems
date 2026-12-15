@@ -13,17 +13,17 @@ counts = Counter(r["status"] for r in rows)
 allowed = {"excluded", "unreviewed", "partial", "literature", "preprint", "project"}
 assert not counts.keys() - allowed, "Unknown status"
 readme = (root / "README.md").read_text(encoding="utf-8")
-matches = re.findall(r"^(\d+)\. ([✅⬜🟨]) .*?`((?:CAR|SIM15)-[\d.]+)`", readme, flags=re.M)
+matches = re.findall(r"^(\d+)\. ([✅⬜🔁]) .*?`((?:CAR|SIM15)-[\d.]+)`", readme, flags=re.M)
 ids = {r["id"]: r["status"] for r in rows if r["status"] != "excluded"}
 assert len(matches) == len(ids) and {i for _, _, i in matches} == ids.keys(), "README IDs do not match"
 assert sorted(int(n) for n, _, _ in matches) == list(range(1, len(ids) + 1)), "README numbering has gaps or repeats"
-symbols = {"unreviewed": "⬜", "partial": "🟨", "literature": "✅", "preprint": "✅", "project": "✅"}
+symbols = {"unreviewed": "⬜", "partial": "🔁", "literature": "✅", "preprint": "✅", "project": "✅"}
 assert all(symbol == symbols[ids[i]] for _, symbol, i in matches), "README status does not match"
 expected = {
     "Total in scope": len(ids),
     "✅ Known answers": counts["literature"] + counts["preprint"],
     "✅ Project solutions": counts["project"],
-    "🟨 Partial or model-specific": counts["partial"],
+    "🔁 Partial or model-specific": counts["partial"],
     "⬜ To review or work on": counts["unreviewed"],
 }
 for label, value in expected.items():

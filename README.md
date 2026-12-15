@@ -8,11 +8,11 @@ My research catalog for mathematical cryptography and its connections with algeb
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
 | ✅ Project solutions | 0 |
-| 🟨 Partial or model-specific | 1 |
+| 🔁 Partial or model-specific | 1 |
 | ⬜ To review or work on | 80 |
 <!-- /catalog-counts -->
 
-**✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🟨 Partial** (scope or assumptions remain to be checked).
+**✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
 
 The starting corpus is [Claude Carlet's Chapter 13](https://doi.org/10.1017/9781108606806.015) (using the [author's numbered draft](https://www.math.univ-paris13.fr/~carlet/book-fcts-Bool-vect-crypt-codes.pdf)) and the [Simons Institute's 2015 list](https://simons.berkeley.edu/open-problems-cryptography-summer-2015). Each numbered source item counts once, even when it has several clauses. Of 86 numbered source items, three are outside this mathematical research scope. See the [full ledger](catalog/problems.tsv) and [scope notes](catalog/README.md).
 
@@ -127,7 +127,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 ### Computational complexity and memory hardness
 
 81. ⬜ **Interactive proofs for deterministic time-space computations with the specified resource bounds.** `SIM15-04`
-82. 🟨 **Near-quadratic parallel amortized space-time lower bound for scrypt.** `SIM15-06` · [Model-specific answer](https://iacr.org/archive/eurocrypt2017/10210233/10210233.pdf)
+82. 🔁 **Near-quadratic parallel amortized space-time lower bound for scrypt.** `SIM15-06` · [Model-specific answer](https://iacr.org/archive/eurocrypt2017/10210233/10210233.pdf)
 
 ### Algebraic cryptography and multilinear maps
 
