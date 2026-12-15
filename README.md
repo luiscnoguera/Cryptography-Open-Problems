@@ -1,0 +1,147 @@
+# Cryptography Open Problems
+
+My research catalog for mathematical cryptography and its connections with algebra, coding theory and computational complexity. I record complete proofs separately from partial progress and give credit when an answer or method comes from the literature.
+
+<!-- catalog-counts -->
+| Catalog status | Count |
+|---|---:|
+| Total in scope | 83 |
+| ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
+| ✅ Project solutions | 0 |
+| 🟨 Partial or model-specific | 1 |
+| ⬜ To review or work on | 80 |
+<!-- /catalog-counts -->
+
+**✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🟨 Partial** (scope or assumptions remain to be checked).
+
+The starting corpus is [Claude Carlet's Chapter 13](https://doi.org/10.1017/9781108606806.015) (using the [author's numbered draft](https://www.math.univ-paris13.fr/~carlet/book-fcts-Bool-vect-crypt-codes.pdf)) and the [Simons Institute's 2015 list](https://simons.berkeley.edu/open-problems-cryptography-summer-2015). Each numbered source item counts once, even when it has several clauses. Of 86 numbered source items, three are outside this mathematical research scope. See the [full ledger](catalog/problems.tsv) and [scope notes](catalog/README.md).
+
+## Problem catalog
+
+The labels in parentheses point to the original numbering. These are short descriptions; read the source before using an entry as a formal statement.
+
+### Cryptographic functions
+
+1. ⬜ **Period formulas for nonlinear feedback shift registers.** `CAR-13.1.2`
+
+### Boolean and vectorial functions, Reed–Muller codes
+
+2. ⬜ **Minimum numerical degree for Boolean functions that depend on every input.** `CAR-13.2.1`
+3. ⬜ **Coset leaders of the first-order Reed–Muller code.** `CAR-13.2.2`
+4. ⬜ **Counts of balanced quadratic functions and weights in the dual of second-order Reed–Muller.** `CAR-13.2.3`
+5. ⬜ **Possible weights and weight distribution of third-order Reed–Muller.** `CAR-13.2.4`
+6. ⬜ **Classification by divisibility of the Walsh spectrum.** `CAR-13.2.5`
+7. ⬜ **Secondary constructions using numerical normal forms.** `CAR-13.2.6`
+8. ⬜ **Optimal nonlinearity in odd dimension, including nine variables.** `CAR-13.2.7`
+9. ⬜ **Optimal nonlinearity for balanced functions and Dobbertin's conjecture.** `CAR-13.2.8`
+10. ⬜ **Better nonlinearity bounds for vectorial functions in the two specified dimension ranges.** `CAR-13.2.9`
+11. ⬜ **Classify equality in the specified third- and fourth-Walsh-moment identities.** `CAR-13.2.10`
+12. ⬜ **Transforms obtained from individual bits of numerical normal-form coefficients.** `CAR-13.2.11`
+
+### Bent and plateaued functions
+
+13. ⬜ **Classify cubic bent functions and extend the classification to plateaued functions.** `CAR-13.3.1`
+14. ⬜ **Lower bounds on counts of bent and plateaued functions.** `CAR-13.3.2`
+15. ✅ **Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions?.** `CAR-13.3.3` · [Public preprint answer](https://arxiv.org/abs/2610.32239v1)
+16. ⬜ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4`
+17. ⬜ **Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant.** `CAR-13.3.5`
+18. ⬜ **Classification of self-dual bent functions.** `CAR-13.3.6`
+19. ⬜ **Algebraic normal forms or trace descriptions of partial-spread bent functions.** `CAR-13.3.7`
+20. ⬜ **Constructive description of the partial-spread class.** `CAR-13.3.8`
+21. ⬜ **Size of the partial-spread class and prevalence of its full-spread subclass.** `CAR-13.3.9`
+22. ⬜ **Degree spectrum of positive partial-spread bent functions.** `CAR-13.3.10`
+23. ⬜ **Weak normality of the specified Kasami bent functions.** `CAR-13.3.11`
+24. ⬜ **Univariate descriptions of Niho bent functions from Subiaco and Adelaide o-polynomials.** `CAR-13.3.12`
+25. ⬜ **Duals of the specified first and third Niho bent constructions.** `CAR-13.3.13`
+26. ⬜ **Maximum number of affine derivatives of a nonquadratic bent function.** `CAR-13.3.14`
+27. ⬜ **Codes with Kerdock parameters outside the specified Reed–Muller equivalence class.** `CAR-13.3.15`
+28. ⬜ **General constructions of bent vectorial functions.** `CAR-13.3.16`
+29. ⬜ **Hyper-bent functions outside the specified partial-spread EA class in more than four variables.** `CAR-13.3.17`
+30. ⬜ **Existence above dimension three when all second derivatives in independent directions are balanced.** `CAR-13.3.18`
+31. ⬜ **Nonquadratic bent members of the positive class C.** `CAR-13.3.19`
+32. ⬜ **A geometric description of plateauedness.** `CAR-13.3.20`
+
+### Correlation immunity and resiliency
+
+33. ⬜ **Lower bound on the number of resilient functions.** `CAR-13.4.1`
+34. ⬜ **Upper bound on the number of resilient functions.** `CAR-13.4.2`
+35. ⬜ **Existence of nonaffine symmetric 3-resilient functions.** `CAR-13.4.3`
+36. ⬜ **Monotonicity in input dimension of minimum nonzero weight under correlation immunity.** `CAR-13.4.4`
+37. ⬜ **Exact minimum nonzero weight under correlation immunity.** `CAR-13.4.5`
+38. ⬜ **Classification of equality in the Siegenthaler bound.** `CAR-13.4.6`
+
+### Algebraic immunity
+
+39. ⬜ **Lower count bound for functions of maximum algebraic immunity.** `CAR-13.5.1`
+40. ⬜ **Upper count bound for functions of maximum algebraic immunity.** `CAR-13.5.2`
+41. ⬜ **Hyper-nonlinearity bound for the indicator of the specified interval of field powers.** `CAR-13.5.3`
+42. ⬜ **Efficient functions with good algebraic immunity, fast algebraic immunity and nonlinearity.** `CAR-13.5.4`
+43. ⬜ **Maximum resiliency subject to optimal algebraic immunity.** `CAR-13.5.5`
+44. ⬜ **Maximum nonlinearity subject to optimal algebraic immunity.** `CAR-13.5.6`
+
+### Finite fields, APN and other vectorial functions
+
+45. ⬜ **Can a square vectorial function in even dimension exceed the specified nonlinearity threshold?.** `CAR-13.6.1`
+46. ⬜ **Existence of nonquadratic crooked functions.** `CAR-13.6.2`
+47. ⬜ **New CCZ classes of APN functions from algebraic normal forms.** `CAR-13.6.3`
+48. ⬜ **New APN power exponents or proof of completeness.** `CAR-13.6.4`
+49. ⬜ **Infinite families combining APN with low nonlinearity.** `CAR-13.6.5`
+50. ⬜ **Extending the specified APN binomials to trinomials or quadrinomials.** `CAR-13.6.6`
+51. ⬜ **Systematic alternatives to switching for secondary APN, AB and 4-uniform constructions.** `CAR-13.6.7`
+52. ⬜ **AB classes derived via CCZ equivalence from Kasami, Welch and Niho functions.** `CAR-13.6.8`
+53. ⬜ **AB examples outside the CCZ classes of both power and quadratic functions.** `CAR-13.6.9`
+54. ⬜ **Infinite APN and AB families outside the CCZ classes of both power and quadratic functions.** `CAR-13.6.10`
+55. ⬜ **Componentwise APN examples that are neither AB nor power permutations.** `CAR-13.6.11`
+56. ⬜ **Odd-dimensional APN functions that are not componentwise APN.** `CAR-13.6.12`
+57. ⬜ **Invariance of componentwise APN under inversion and CCZ equivalence.** `CAR-13.6.13`
+58. ⬜ **Componentwise Walsh uniformity of Kasami APN functions.** `CAR-13.6.14`
+59. ⬜ **Constructing EA-inequivalent APN functions with the same gamma function.** `CAR-13.6.15`
+60. ⬜ **APN permutations in even dimension at least eight.** `CAR-13.6.16`
+61. ⬜ **Constructions connecting APN or AB functions with perfect nonlinear functions.** `CAR-13.6.17`
+62. ⬜ **Classification of APN functions, extended Walsh spectra or nonlinearities.** `CAR-13.6.18`
+63. ⬜ **Existence of differentially 6-uniform functions in the specified dimensions.** `CAR-13.6.19`
+64. ⬜ **Dimension pairs attaining Nyberg's bound.** `CAR-13.6.20`
+65. ⬜ **Infinite families of componentwise Walsh-uniform 4-uniform functions.** `CAR-13.6.21`
+66. ⬜ **Classify APN maps given by pairs of equal-degree bivariate homogeneous polynomials.** `CAR-13.6.22`
+
+### Masked implementations, weight slices and additive combinatorics
+
+67. ⬜ **Classify functions admitting uniform higher-order threshold implementations.** `CAR-13.7.1`
+68. ⬜ **Uniform order n−1 threshold implementation of finite-field inversion.** `CAR-13.7.2`
+69. ⬜ **Uniform threshold implementations of the specified order for AB functions.** `CAR-13.7.3`
+70. ⬜ **General primary constructions of uniform threshold implementations.** `CAR-13.7.4`
+71. ⬜ **Broader secondary constructions of uniform threshold implementations.** `CAR-13.7.5`
+72. ⬜ **Nonquadratic bent functions affine on every intermediate Hamming slice.** `CAR-13.7.6`
+73. ⬜ **Exact exponent and asymptotic comparison for the weight-restricted immunity bound.** `CAR-13.7.7`
+74. ⬜ **Minimum input dimension at specified immunity and resiliency.** `CAR-13.7.9`
+75. ⬜ **Improve the algebraic immunity upper bound for resilient functions.** `CAR-13.7.10`
+76. ⬜ **A Hamming-distance version of inverse Gowers theory in characteristic two.** `CAR-13.7.11`
+
+### Public-key foundations, lattices and zero knowledge
+
+77. ⬜ **Derive one-way permutations from worst-case lattice hardness.** `SIM15-01`
+78. ✅ **Noninteractive zero-knowledge proofs for NP from plain LWE.** `SIM15-02` · [Published answer](https://eprint.iacr.org/2019/158)
+79. ⬜ **Indistinguishability obfuscation from LWE alone.** `SIM15-03`
+83. ⬜ **Do statistical and perfect zero-knowledge classes coincide?.** `SIM15-08`
+
+### Computational complexity and memory hardness
+
+80. ⬜ **Interactive proofs for deterministic time-space computations with the specified resource bounds.** `SIM15-04`
+81. 🟨 **Near-quadratic parallel amortized space-time lower bound for scrypt.** `SIM15-06` · [Model-specific answer](https://iacr.org/archive/eurocrypt2017/10210233/10210233.pdf)
+
+### Algebraic cryptography and multilinear maps
+
+82. ⬜ **A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms.** `SIM15-07`
+
+### Elliptic curves and isogenies
+
+The first intake source for this area is [Gerhard Frey's *Isogenies in Theory and Praxis*](https://link.springer.com/chapter/10.1007/978-3-319-10683-0_3). No items from it enter the count until their exact statements and current status have been reviewed.
+
+## Solutions
+
+- [Known answers in the literature](solutions/literature/README.md)
+- [Project solutions](solutions/ours/README.md)
+
+## Lean 4
+
+Install [Elan](https://lean-lang.org/install/manual/), then run `lake build` at the repository root. The pinned toolchain is in `lean-toolchain`. Run `python3 scripts/check_catalog.py` to verify that the README and ledger agree. The initial Lean module checks a general fact about information loss under a map; it is not counted as a solution to a catalog entry.

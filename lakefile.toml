@@ -1,0 +1,6 @@
+name = "cryptography_open_problems"
+version = "0.1.0"
+defaultTargets = ["CryptoOpenProblems"]
+
+[[lean_lib]]
+name = "CryptoOpenProblems"
