@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 36 |
-| 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 42 |
+| ✅ Project solutions | 40 |
+| 🔁 Partial or model-specific | 10 |
+| ⬜ To review or work on | 31 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -30,10 +30,10 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 ### Boolean and vectorial functions, Reed–Muller codes
 
-2. ⬜ **Minimum numerical degree for Boolean functions that depend on every input.** `CAR-13.2.1`
+2. 🔁 **Minimum numerical degree for Boolean functions that depend on every input.** `CAR-13.2.1` · [Partial result](solutions/partial/CAR-13.2.1/README.md)
 3. ✅ **Coset leaders of the first-order Reed–Muller code.** `CAR-13.2.2` · [Project proof](solutions/ours/CAR-13.2.2/README.md)
 4. ✅ **Counts of balanced quadratic functions and weights in the dual of second-order Reed–Muller.** `CAR-13.2.3` · [Project proof](solutions/ours/CAR-13.2.3/README.md)
-5. ⬜ **Possible weights and weight distribution of third-order Reed–Muller.** `CAR-13.2.4`
+5. ✅ **Possible weights and weight distribution of third-order Reed–Muller.** `CAR-13.2.4` · [Project proof](solutions/ours/CAR-13.2.4/README.md)
 6. ✅ **Classification by divisibility of the Walsh spectrum.** `CAR-13.2.5` · [Project proof](solutions/ours/CAR-13.2.5/README.md)
 7. ✅ **Secondary constructions using numerical normal forms.** `CAR-13.2.6` · [Project proof](solutions/ours/CAR-13.2.6/README.md)
 8. ⬜ **Optimal nonlinearity in odd dimension, including nine variables.** `CAR-13.2.7`
@@ -48,20 +48,20 @@ The source IDs point to the original numbering. These are short descriptions; re
 14. ✅ **Lower bounds on counts of bent and plateaued functions.** `CAR-13.3.2` · [Project proof](solutions/ours/CAR-13.3.2/README.md)
 15. ✅ **Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions?.** `CAR-13.3.3` · [Public preprint answer](https://arxiv.org/abs/2610.32239v1)
 16. ✅ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4` · [Project proof](solutions/ours/CAR-13.3.4/README.md)
-17. ⬜ **Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant.** `CAR-13.3.5`
+17. 🔁 **Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant.** `CAR-13.3.5` · [Partial result](solutions/partial/CAR-13.3.5/README.md)
 18. ✅ **Classification of self-dual bent functions.** `CAR-13.3.6` · [Project proof](solutions/ours/CAR-13.3.6/README.md)
 19. ✅ **Algebraic normal forms or trace descriptions of partial-spread bent functions.** `CAR-13.3.7` · [Project proof](solutions/ours/CAR-13.3.7/README.md)
 20. ✅ **Constructive description of the partial-spread class.** `CAR-13.3.8` · [Project proof](solutions/ours/CAR-13.3.8/README.md)
 21. ⬜ **Size of the partial-spread class and prevalence of its full-spread subclass.** `CAR-13.3.9`
-22. ⬜ **Degree spectrum of positive partial-spread bent functions.** `CAR-13.3.10`
-23. ⬜ **Weak normality of the specified Kasami bent functions.** `CAR-13.3.11`
+22. 🔁 **Degree spectrum of positive partial-spread bent functions.** `CAR-13.3.10` · [Partial result](solutions/partial/CAR-13.3.10/README.md)
+23. ✅ **Weak normality of the specified Kasami bent functions.** `CAR-13.3.11` · [Project proof](solutions/ours/CAR-13.3.11/README.md)
 24. ✅ **Univariate descriptions of Niho bent functions from Subiaco and Adelaide o-polynomials.** `CAR-13.3.12` · [Project proof](solutions/ours/CAR-13.3.12/README.md)
 25. ✅ **Duals of the specified first and third Niho bent constructions.** `CAR-13.3.13` · [Project proof](solutions/ours/CAR-13.3.13/README.md)
 26. ✅ **Maximum number of affine derivatives of a nonquadratic bent function.** `CAR-13.3.14` · [Project proof](solutions/ours/CAR-13.3.14/README.md)
 27. ⬜ **Codes with Kerdock parameters outside the specified Reed–Muller equivalence class.** `CAR-13.3.15`
 28. ✅ **General constructions of bent vectorial functions.** `CAR-13.3.16` · [Project proof](solutions/ours/CAR-13.3.16/README.md)
 29. ⬜ **Hyper-bent functions outside the specified partial-spread EA class in more than four variables.** `CAR-13.3.17`
-30. ⬜ **Existence above dimension three when all second derivatives in independent directions are balanced.** `CAR-13.3.18`
+30. 🔁 **Existence above dimension three when all second derivatives in independent directions are balanced.** `CAR-13.3.18` · [Partial result](solutions/partial/CAR-13.3.18/README.md)
 31. ⬜ **Nonquadratic bent members of the positive class C.** `CAR-13.3.19`
 32. ✅ **A geometric description of plateauedness.** `CAR-13.3.20` · [Project proof](solutions/ours/CAR-13.3.20/README.md)
 
@@ -79,9 +79,9 @@ The source IDs point to the original numbering. These are short descriptions; re
 39. ✅ **Lower count bound for functions of maximum algebraic immunity.** `CAR-13.5.1` · [Project proof](solutions/ours/CAR-13.5.1/README.md)
 40. ✅ **Upper count bound for functions of maximum algebraic immunity.** `CAR-13.5.2` · [Project proof](solutions/ours/CAR-13.5.2/README.md)
 41. ⬜ **Hyper-nonlinearity bound for the indicator of the specified interval of field powers.** `CAR-13.5.3`
-42. ⬜ **Efficient functions with good algebraic immunity, fast algebraic immunity and nonlinearity.** `CAR-13.5.4`
-43. ⬜ **Maximum resiliency subject to optimal algebraic immunity.** `CAR-13.5.5`
-44. ⬜ **Maximum nonlinearity subject to optimal algebraic immunity.** `CAR-13.5.6`
+42. ✅ **Efficient functions with good algebraic immunity, fast algebraic immunity and nonlinearity.** `CAR-13.5.4` · [Project proof](solutions/ours/CAR-13.5.4/README.md)
+43. 🔁 **Maximum resiliency subject to optimal algebraic immunity.** `CAR-13.5.5` · [Partial result](solutions/partial/CAR-13.5.5/README.md)
+44. 🔁 **Maximum nonlinearity subject to optimal algebraic immunity.** `CAR-13.5.6` · [Partial result](solutions/partial/CAR-13.5.6/README.md)
 
 ### Finite fields, APN and other vectorial functions
 
@@ -110,14 +110,14 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 ### Masked implementations, weight slices and additive combinatorics
 
-67. ⬜ **Classify functions admitting uniform higher-order threshold implementations.** `CAR-13.7.1`
+67. ✅ **Classify functions admitting uniform higher-order threshold implementations.** `CAR-13.7.1` · [Project proof](solutions/ours/CAR-13.7.1/README.md)
 68. ⬜ **Uniform order n−1 threshold implementation of finite-field inversion.** `CAR-13.7.2`
 69. ✅ **Uniform threshold implementations of the specified order for AB functions.** `CAR-13.7.3` · [Project proof](solutions/ours/CAR-13.7.3/README.md)
 70. ✅ **General primary constructions of uniform threshold implementations.** `CAR-13.7.4` · [Project proof](solutions/ours/CAR-13.7.4/README.md)
 71. ✅ **Broader secondary constructions of uniform threshold implementations.** `CAR-13.7.5` · [Project proof](solutions/ours/CAR-13.7.5/README.md)
 72. ⬜ **Nonquadratic bent functions affine on every intermediate Hamming slice.** `CAR-13.7.6`
 73. ✅ **Exact exponent and asymptotic comparison for the weight-restricted immunity bound.** `CAR-13.7.7` · [Project proof](solutions/ours/CAR-13.7.7/README.md)
-74. ⬜ **Minimum input dimension at specified immunity and resiliency.** `CAR-13.7.9`
+74. 🔁 **Minimum input dimension at specified immunity and resiliency.** `CAR-13.7.9` · [Partial result](solutions/partial/CAR-13.7.9/README.md)
 75. ⬜ **Improve the algebraic immunity upper bound for resilient functions.** `CAR-13.7.10`
 76. ✅ **A Hamming-distance version of inverse Gowers theory in characteristic two.** `CAR-13.7.11` · [Project proof](solutions/ours/CAR-13.7.11/README.md)
 
