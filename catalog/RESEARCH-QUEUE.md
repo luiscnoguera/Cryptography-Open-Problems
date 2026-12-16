@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [CAR-13.3.19](../solutions/ours/CAR-13.3.19/README.md) is answered affirmatively: a signed reciprocal certificate gives a degree-six bent norm lift on 12 inputs, and the same certificate extends to all multiples of 12.
+
 - [Round 30](../solutions/partial/ROUND-30.md): exact scalar differential uniformity 20 at (5,1) and only 68 or 70 left at (7,1) for `CAR-13.6.20`; new correlation-immunity monotonicity bands (`CAR-13.4.4`); distance and degree-rank restrictions on six-variable candidates (`CAR-13.6.1`). No unrestricted closure.
 
 - [Round 29](../solutions/partial/ROUND-29.md): exact distance and number of nearest repairs from half-power intervals to degree at most \(n-3\); certified balanced optimal-immunity repairs in dimensions 13 and 15; exact Walsh lower bounds rule out 2-resiliency at those minimum repair distances. The unrestricted trade-off is not changed.
@@ -43,8 +45,6 @@ This is a provisional working order, from short, checkable mathematical attempts
 - `CAR-13.4.3`: rotation checkpoint. For symmetric sign values by input weight, fixing three coordinates leaves four binomial-weighted balance equations, indexed by the number of ones fixed. Their only affine solutions for $n>3$ are parity and its complement; excluding all other sign vectors for every $n$ remains unresolved here. [Canteaut and Videau, Proposition 10](https://www.rocq.inria.fr/secret/Anne.Canteaut/Publications/Canteaut_Videau05.pdf#page=6) already treats dimensions through 128, so a smaller enumeration is not progress.
 - `CAR-13.3.18`: the first derivative in a nonzero direction descends to the quotient by that direction. If every independent second derivative is balanced, each descended function is bent. Thus only odd dimensions are candidates. This does not settle existence in odd dimension; [Carlet et al.](https://doi.org/10.3934/amc.2017061) address further restrictions. Leave the item pending.
 
-- `CAR-13.3.19`: no nonquadratic witness found in the two smallest norm-lift searches ($n=6,8$); a finite negative search does not resolve existence. Rotated to the binomial cutoff `CAR-13.7.7`, now answered.
-
 - The fixed-dimension affine-flat lemma closes the Walsh divisibility problem and yields a parity certificate for plateauedness. The single-point moment condition CAR-13.2.10 is now answered by a plane-incidence criterion, not by the stronger all-translates criterion.
 - For `CAR-13.6.20`, [the quadratic minimum is exact](../solutions/partial/Quadratic-differential-uniformity.md), and the new nonquadratic (6,4) witness attains Nyberg's bound. Other pairs still need classification.
 
@@ -67,7 +67,6 @@ Work within the exact parameter range; a small instance alone does not settle a 
 | 4 | `CAR-13.2.1` | Minimum numerical degree for Boolean functions that depend on every input |
 | 5 | `CAR-13.3.5` | Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant |
 | 6 | `CAR-13.3.10` | Degree spectrum of positive partial-spread bent functions |
-| 7 | `CAR-13.3.19` | Nonquadratic bent members of the positive class C |
 | 8 | `CAR-13.5.3` | Hyper-nonlinearity bound for the indicator of the specified interval of field powers |
 | 9 | `CAR-13.5.5` | Maximum resiliency subject to optimal algebraic immunity |
 | 10 | `CAR-13.5.6` | Maximum nonlinearity subject to optimal algebraic immunity |
@@ -119,6 +118,7 @@ Not part of the active queue. See the [project proofs](../solutions/ours/README.
 
 | Order | Source ID | Problem |
 |---:|---|---|
+| — | `CAR-13.3.19` | Nonquadratic bent members of class C+ |
 | — | `CAR-13.3.3` | Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions? |
 | — | `SIM15-02` | Noninteractive zero-knowledge proofs for NP from plain LWE |
 | — | `CAR-13.3.14` | Maximum number of affine derivatives of a nonquadratic bent function |

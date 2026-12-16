@@ -7,8 +7,8 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 44 |
-| 🔁 Partial or model-specific | 20 |
+| ✅ Project solutions | 45 |
+| 🔁 Partial or model-specific | 19 |
 | ⬜ To review or work on | 17 |
 <!-- /catalog-counts -->
 
@@ -62,7 +62,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 28. ✅ **General constructions of bent vectorial functions.** `CAR-13.3.16` · [Project proof](solutions/ours/CAR-13.3.16/README.md)
 29. ⬜ **Hyper-bent functions outside the specified partial-spread EA class in more than four variables.** `CAR-13.3.17`
 30. 🔁 **Existence above dimension three when all second derivatives in independent directions are balanced.** `CAR-13.3.18` · [Partial result](solutions/partial/CAR-13.3.18/README.md) · [Further restriction](solutions/partial/ROUND-15.md)
-31. 🔁 **Nonquadratic bent members of the positive class C.** `CAR-13.3.19` · [Partial result](solutions/partial/CAR-13.3.19/README.md)
+31. ✅ **Nonquadratic bent functions in class C+.** `CAR-13.3.19` · [Project proof](solutions/ours/CAR-13.3.19/README.md)
 32. ✅ **A geometric description of plateauedness.** `CAR-13.3.20` · [Project proof](solutions/ours/CAR-13.3.20/README.md)
 
 ### Correlation immunity and resiliency

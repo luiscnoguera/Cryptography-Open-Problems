@@ -6,6 +6,7 @@ The author line identifies responsibility for the solution presented here. It do
 
 | Project proof | What I present here | What I credit |
 |---|---|---|
+| [CAR-13.3.19](solutions/ours/CAR-13.3.19/README.md) | I give an explicit signed reciprocal certificate for a nonquadratic bent norm lift and extend it by relative trace. | John F. Dillon for class C+ and the reciprocal-Walsh criterion; Claude Carlet for the open question and the exposition of the criterion. |
 | [CAR-13.2.3](solutions/ours/CAR-13.2.3/README.md) | A unified derivation of the quadratic count and the full dual distribution, with independent enumeration checks. | Cusick and Borissov for the published rank-counting antecedent; Jessie MacWilliams for the weight-enumerator transform. |
 | [CAR-13.3.14](solutions/ours/CAR-13.3.14/README.md) | The sharp maximum at every admissible degree, with a degree-parameterized attaining family and a Lean check of its cubic coefficients. | Claude Carlet for the question and sharp cubic lower bound; Claude Carlet and Irene Villa for the coordinate reduction; the Maiorana–McFarland construction for bentness. |
 | [CAR-13.7.7](solutions/ours/CAR-13.7.7/README.md) | The exact integer cutoff, the uniform gap estimate and the central and off-center asymptotics. | Claude Carlet, Pierrick Méaux and Yann Rotella for the rank bound that poses the binomial threshold. |
