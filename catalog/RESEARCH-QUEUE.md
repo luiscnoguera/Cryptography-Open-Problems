@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [CAR-13.3.3](../solutions/ours/CAR-13.3.3/README.md): a new project proof gives complete quadratic graph-slice rank criteria and counterexamples passing the earlier weight test. The first negative answer and the dimension-eight example remain credited to Feng, Jiang, Li, Li and Tang.
+
 - [CAR-13.6.15](../solutions/ours/CAR-13.6.15/README.md) is closed negatively in the arbitrary-input scope: the Gold cube has no EA-inequivalent mate in any dimension at least five. The existence of such mates for other inputs is not decided by this proof.
 
 - [Round 34](../solutions/partial/ROUND-34.md): grouped spectral-residue arguments give stronger odd-dimensional nonlinearity bounds (CAR-13.2.9/13.6.1); a shared affine-plane kernel gives a full rank-one-switch exclusion from quadratic APN seeds in dimension seven (CAR-13.6.9/13.6.12). No unrestricted catalog closure.

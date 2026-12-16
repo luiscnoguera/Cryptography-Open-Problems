@@ -6,8 +6,8 @@ My research catalog for mathematical cryptography and its connections with algeb
 | Catalog status | Count |
 |---|---:|
 | Total in scope | 83 |
-| ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 46 |
+| ✅ Literature-only answers (peer-reviewed) | 1 |
+| ✅ Project solutions | 47 |
 | 🔁 Partial or model-specific | 18 |
 | ⬜ To review or work on | 17 |
 <!-- /catalog-counts -->
@@ -46,7 +46,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 13. ✅ **Classify cubic bent functions and extend the classification to plateaued functions.** `CAR-13.3.1` · [Project proof](solutions/ours/CAR-13.3.1/README.md)
 14. ✅ **Lower bounds on counts of bent and plateaued functions.** `CAR-13.3.2` · [Project proof](solutions/ours/CAR-13.3.2/README.md)
-15. ✅ **Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions?.** `CAR-13.3.3` · [Public preprint answer](https://arxiv.org/abs/2610.32239v1)
+15. ✅ **Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions?** `CAR-13.3.3` · [Project proof](solutions/ours/CAR-13.3.3/README.md) · [Earlier negative answer](https://arxiv.org/abs/2610.32239v1)
 16. ✅ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4` · [Project proof](solutions/ours/CAR-13.3.4/README.md)
 17. 🔁 **Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant.** `CAR-13.3.5` · [Partial result](solutions/partial/CAR-13.3.5/README.md)
 18. ✅ **Classification of self-dual bent functions.** `CAR-13.3.6` · [Project proof](solutions/ours/CAR-13.3.6/README.md)

@@ -4,6 +4,7 @@ Complete written proofs and reconstructions for the exact catalog questions. The
 
 | Source ID | Result | Verification |
 |---|---|---|
+| [CAR-13.3.3](CAR-13.3.3/README.md) | A different counterexample to the bent-sum conjecture, with an exact rank criterion for quadratic graph supports. | Written proof; 32,704 exact Walsh checks of the constructive direction. |
 | [CAR-13.3.19](CAR-13.3.19/README.md) | Explicit degree-six bent functions in Dillon's class C+ on 12 inputs and on all multiples of 12. | Written proof and exact independent verifier for all 4096 frequencies in dimension 12. |
 | [CAR-13.2.3](CAR-13.2.3/README.md) | Exact balanced quadratic counts and the weight distribution of the dual second-order Reed–Muller code. | Written proof of both clauses; exact enumeration in dimensions 3–5. |
 | [CAR-13.3.14](CAR-13.3.14/README.md) | At degree $d\geq3$, the sharp maximum of affine derivatives is $2^{n-d}$ over the degrees where such bent functions exist. | Written proof; Lean checks the cubic coefficient identities. |
