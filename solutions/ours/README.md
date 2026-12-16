@@ -21,3 +21,6 @@ Complete written proofs and reconstructions for the exact catalog questions. The
 | [CAR-13.2.10](CAR-13.2.10/README.md) | Plane-incidence classification of the scalar and vector Walsh moment equality, with sign forced. | Written proof; scalar identity checked on all Boolean functions in dimensions 1–4. |
 | [CAR-13.3.6](CAR-13.3.6/README.md) | Exact coefficient criteria for self-dual bent functions, including complementary pairing at top degree. | Written proof; checked against all truth tables in dimensions 2 and 4. |
 | [CAR-13.3.8](CAR-13.3.8/README.md) | A simultaneous-column constructive parameterization of all PS functions. | Written proof; exact normalized ordered chart counts in dimension six. |
+| [CAR-13.3.2](CAR-13.3.2/README.md) | Lower counts at every plateaued amplitude from exact intersections of Maiorana–McFarland charts. | Written proof; checked against exact chart sizes and intersections in dimensions 3 and 4. |
+| [CAR-13.5.1](CAR-13.5.1/README.md) | Explicit odd- and even-dimensional lower counts for maximum algebraic immunity. | Written proof; compared with exact exhaustive rank counts in dimensions 1–4. |
+| [CAR-13.5.2](CAR-13.5.2/README.md) | Finite upper counts using the affine spans of local support blocks. | Written proof; the bound agrees with exact exhaustive counts in dimensions 1–4. |

@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 17 |
+| ✅ Project solutions | 20 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 61 |
+| ⬜ To review or work on | 58 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -45,7 +45,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 ### Bent and plateaued functions
 
 13. ⬜ **Classify cubic bent functions and extend the classification to plateaued functions.** `CAR-13.3.1`
-14. ⬜ **Lower bounds on counts of bent and plateaued functions.** `CAR-13.3.2`
+14. ✅ **Lower bounds on counts of bent and plateaued functions.** `CAR-13.3.2` · [Project proof](solutions/ours/CAR-13.3.2/README.md)
 15. ✅ **Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions?.** `CAR-13.3.3` · [Public preprint answer](https://arxiv.org/abs/2610.32239v1)
 16. ⬜ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4`
 17. ⬜ **Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant.** `CAR-13.3.5`
@@ -76,8 +76,8 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 ### Algebraic immunity
 
-39. ⬜ **Lower count bound for functions of maximum algebraic immunity.** `CAR-13.5.1`
-40. ⬜ **Upper count bound for functions of maximum algebraic immunity.** `CAR-13.5.2`
+39. ✅ **Lower count bound for functions of maximum algebraic immunity.** `CAR-13.5.1` · [Project proof](solutions/ours/CAR-13.5.1/README.md)
+40. ✅ **Upper count bound for functions of maximum algebraic immunity.** `CAR-13.5.2` · [Project proof](solutions/ours/CAR-13.5.2/README.md)
 41. ⬜ **Hyper-nonlinearity bound for the indicator of the specified interval of field powers.** `CAR-13.5.3`
 42. ⬜ **Efficient functions with good algebraic immunity, fast algebraic immunity and nonlinearity.** `CAR-13.5.4`
 43. ⬜ **Maximum resiliency subject to optimal algebraic immunity.** `CAR-13.5.5`
