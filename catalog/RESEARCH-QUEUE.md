@@ -2,9 +2,11 @@
 
 This is a provisional working order, from short, checkable mathematical attempts to broader research questions. It estimates the cost of a useful first attempt, not the intrinsic difficulty or current open status. The [catalog](problems.tsv) remains the source of truth for statuses and source locators. Skip any problem already answered in that catalog.
 
-**How I work:** Read the exact original statement, check prior results, and try a direct argument or a finite witness where appropriate. If two distinct approaches reach the same unresolved step, record the precise obstruction and move to the next item, switching families if needed. Revisit only when new evidence, a proof idea, or a relevant lemma changes that step. Mark a restricted result as partial, and distinguish code checks from proofs and Lean verification.
+**How I work:** Read the exact original statement, check prior results, and try a direct argument or a finite witness where appropriate. If a decisive step is out of reach and no new idea attacks it, record the precise obstruction and immediately switch questions, preferably to a different family. Revisit only when new evidence, a proof idea, or a relevant lemma changes that step. Mark a restricted result as partial, and distinguish code checks from proofs and Lean verification.
 
 ## First pass
+
+- [CAR-13.3.18](../solutions/ours/CAR-13.3.18/README.md) is now closed negatively for every dimension above three: mixed Walsh products give a character normalization modulo four, and integer coefficient valuations force dimension three.
 
 - [Round 43](../solutions/partial/ROUND-43.md): for every admissible 12-input parent of the degree-four-extension APN binomial, any nonzero binary-linear perturbation through the relative norm to the 64-element subfield destroys APNness (all six norm Frobenius monomials simultaneously). Other sparse supports and higher dimensions remain pending for CAR-13.6.6.
 
@@ -48,14 +50,13 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 - [Round 18](../solutions/partial/ROUND-18.md): sharp constant-flat guarantees at Walsh support sizes 4 and 16 for `CAR-13.3.5`, and a one- and two-member replacement obstruction for `CAR-13.3.10`. The general questions remain pending.
 
-- [Round 17](../solutions/partial/ROUND-17.md): restricted five-layer changes from parity excluded in dimensions 5–256 for `CAR-13.4.3`; a quantitative cubic rank-drop bound for `CAR-13.3.18`. Both general problems remain open in this catalog. Do not rerun these same restrictions without a new proof idea.
+- [Round 17](../solutions/partial/ROUND-17.md): restricted five-layer changes from parity excluded in dimensions 5–256 for `CAR-13.4.3`; a quantitative cubic rank-drop bound for `CAR-13.3.18`. CAR-13.4.3 remains open here; CAR-13.3.18 is now closed by the general spectral proof. Do not rerun these same restrictions without a new proof idea.
 
 - [Round 16](../solutions/partial/ROUND-16.md): the existence question `CAR-13.6.19` is answered by a (6,4) witness. The arbitrary-pair classification `CAR-13.6.20` remains in the queue.
 
 - [Round 15](../solutions/partial/ROUND-15.md): ten candidates tested, one complete answer and nine restricted results. In particular, skip inverse-function projections for `CAR-13.6.19`, and do not retry single-coset switching for `CAR-13.3.15`.
 
 - `CAR-13.4.3`: rotation checkpoint. For symmetric sign values by input weight, fixing three coordinates leaves four binomial-weighted balance equations, indexed by the number of ones fixed. Their only affine solutions for $n>3$ are parity and its complement; excluding all other sign vectors for every $n$ remains unresolved here. [Canteaut and Videau, Proposition 10](https://www.rocq.inria.fr/secret/Anne.Canteaut/Publications/Canteaut_Videau05.pdf#page=6) already treats dimensions through 128, so a smaller enumeration is not progress.
-- `CAR-13.3.18`: the first derivative in a nonzero direction descends to the quotient by that direction. If every independent second derivative is balanced, each descended function is bent. Thus only odd dimensions are candidates. This does not settle existence in odd dimension; [Carlet et al.](https://doi.org/10.3934/amc.2017061) address further restrictions. Leave the item pending.
 
 - The fixed-dimension affine-flat lemma closes the Walsh divisibility problem and yields a parity certificate for plateauedness. The single-point moment condition CAR-13.2.10 is now answered by a plane-incidence criterion, not by the stronger all-translates criterion.
 - For `CAR-13.6.20`, [the quadratic minimum is exact](../solutions/partial/Quadratic-differential-uniformity.md), and the new nonquadratic (6,4) witness attains Nyberg's bound. Other pairs still need classification.
@@ -67,7 +68,6 @@ Start with an exact finite construction, formula, or small algebraic equivalence
 | Order | Source ID | Problem |
 |---:|---|---|
 | 1 | `CAR-13.4.3` | Existence of nonaffine symmetric 3-resilient functions |
-| 2 | `CAR-13.3.18` | Existence above dimension three when all second derivatives in independent directions are balanced |
 | 3 | `CAR-13.4.4` | Monotonicity in input dimension of minimum nonzero weight under correlation immunity |
 
 ## Structured constructions and bounds
@@ -125,6 +125,8 @@ Review exact models, assumptions, and known barriers before attempting general r
 | 37 | `SIM15-07` | A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms |
 
 ## Already answered
+
+- `CAR-13.3.18`: [complete negative answer above dimension three](../solutions/ours/CAR-13.3.18/README.md).
 
 Not part of the active queue. See the [project proofs](../solutions/ours/README.md) and [literature index](../solutions/literature/README.md) for credit and scope.
 

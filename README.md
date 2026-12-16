@@ -7,8 +7,8 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Literature-only answers (peer-reviewed) | 1 |
-| ✅ Project solutions | 47 |
-| 🔁 Partial or model-specific | 18 |
+| ✅ Project solutions | 48 |
+| 🔁 Partial or model-specific | 17 |
 | ⬜ To review or work on | 17 |
 <!-- /catalog-counts -->
 
@@ -61,7 +61,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 27. 🔁 **Codes with Kerdock parameters outside the specified Reed–Muller equivalence class.** `CAR-13.3.15` · [Partial result](solutions/partial/ROUND-15.md)
 28. ✅ **General constructions of bent vectorial functions.** `CAR-13.3.16` · [Project proof](solutions/ours/CAR-13.3.16/README.md)
 29. ⬜ **Hyper-bent functions outside the specified partial-spread EA class in more than four variables.** `CAR-13.3.17`
-30. 🔁 **Existence above dimension three when all second derivatives in independent directions are balanced.** `CAR-13.3.18` · [Partial result](solutions/partial/CAR-13.3.18/README.md) · [Further restriction](solutions/partial/ROUND-15.md)
+30. ✅ **Existence above dimension three when all second derivatives in independent directions are balanced.** `CAR-13.3.18` · [Project proof](solutions/ours/CAR-13.3.18/README.md)
 31. ✅ **Nonquadratic bent functions in class C+.** `CAR-13.3.19` · [Project proof](solutions/ours/CAR-13.3.19/README.md)
 32. ✅ **A geometric description of plateauedness.** `CAR-13.3.20` · [Project proof](solutions/ours/CAR-13.3.20/README.md)
 

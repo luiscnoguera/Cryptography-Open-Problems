@@ -1,3 +1,5 @@
+> Historical partial result. Superseded by the [complete all-dimension proof](../../ours/CAR-13.3.18/README.md).
+
 # CAR-13.3.18: No second-order bent function in dimension seven
 
 **Partial answer to the catalog question.** Dimension eleven and higher admissible dimensions are not decided here. Carlet and Feukoua already show that a second-order bent function must have dimension $3\bmod4$ and cannot have degree three in dimension greater than three. They mention heuristic searches in dimension seven. This note records an exhaustive reduction in that dimension instead.
