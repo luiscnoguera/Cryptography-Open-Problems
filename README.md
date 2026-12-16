@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 14 |
+| ✅ Project solutions | 17 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 64 |
+| ⬜ To review or work on | 61 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -39,7 +39,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 8. ⬜ **Optimal nonlinearity in odd dimension, including nine variables.** `CAR-13.2.7`
 9. ⬜ **Optimal nonlinearity for balanced functions and Dobbertin's conjecture.** `CAR-13.2.8`
 10. ⬜ **Better nonlinearity bounds for vectorial functions in the two specified dimension ranges.** `CAR-13.2.9`
-11. ⬜ **Classify equality in the specified third- and fourth-Walsh-moment identities.** `CAR-13.2.10`
+11. ✅ **Classify equality in the specified third- and fourth-Walsh-moment identities.** `CAR-13.2.10` · [Project proof](solutions/ours/CAR-13.2.10/README.md)
 12. ✅ **Transforms obtained from individual bits of numerical normal-form coefficients.** `CAR-13.2.11` · [Project proof](solutions/ours/CAR-13.2.11/README.md)
 
 ### Bent and plateaued functions
@@ -49,9 +49,9 @@ The source IDs point to the original numbering. These are short descriptions; re
 15. ✅ **Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions?.** `CAR-13.3.3` · [Public preprint answer](https://arxiv.org/abs/2610.32239v1)
 16. ⬜ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4`
 17. ⬜ **Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant.** `CAR-13.3.5`
-18. ⬜ **Classification of self-dual bent functions.** `CAR-13.3.6`
+18. ✅ **Classification of self-dual bent functions.** `CAR-13.3.6` · [Project proof](solutions/ours/CAR-13.3.6/README.md)
 19. ✅ **Algebraic normal forms or trace descriptions of partial-spread bent functions.** `CAR-13.3.7` · [Project proof](solutions/ours/CAR-13.3.7/README.md)
-20. ⬜ **Constructive description of the partial-spread class.** `CAR-13.3.8`
+20. ✅ **Constructive description of the partial-spread class.** `CAR-13.3.8` · [Project proof](solutions/ours/CAR-13.3.8/README.md)
 21. ⬜ **Size of the partial-spread class and prevalence of its full-spread subclass.** `CAR-13.3.9`
 22. ⬜ **Degree spectrum of positive partial-spread bent functions.** `CAR-13.3.10`
 23. ⬜ **Weak normality of the specified Kasami bent functions.** `CAR-13.3.11`

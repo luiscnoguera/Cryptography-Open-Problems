@@ -18,3 +18,6 @@ Complete written proofs and reconstructions for the exact catalog questions. The
 | [CAR-13.4.1](CAR-13.4.1/README.md) | A finite lower bound for resilient function counts by matching the next Walsh layer across two halves. | Written proof; compared with exact counts in dimensions 1–4. |
 | [CAR-13.4.2](CAR-13.4.2/README.md) | A finite upper bound for the same counts from disjoint Walsh information sets. | Written proof; compared with exact counts in dimensions 1–4. |
 | [CAR-13.3.7](CAR-13.3.7/README.md) | Exact reduced polynomial and trace representations for all binary partial-spread bent functions. | Written proof; 6,048 exact indicator evaluations over three fields. |
+| [CAR-13.2.10](CAR-13.2.10/README.md) | Plane-incidence classification of the scalar and vector Walsh moment equality, with sign forced. | Written proof; scalar identity checked on all Boolean functions in dimensions 1–4. |
+| [CAR-13.3.6](CAR-13.3.6/README.md) | Exact coefficient criteria for self-dual bent functions, including complementary pairing at top degree. | Written proof; checked against all truth tables in dimensions 2 and 4. |
+| [CAR-13.3.8](CAR-13.3.8/README.md) | A simultaneous-column constructive parameterization of all PS functions. | Written proof; exact normalized ordered chart counts in dimension six. |
