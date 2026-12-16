@@ -13,7 +13,7 @@ The [completed Fourier estimate](../CAR-13.5.3-completed-tail.md) applies to thi
  \max_{\mathrm{AI}(g)=m+1}\mathrm{NL}(g)
  \ \ge\ \frac q2-\frac{\sqrt q}{2\pi}\log q-O(\sqrt q).
 \]
-The improvement is in the leading constant of the certified deficit bound, not a proof that the family is optimal. I credit [Carlet and Feng, ASIACRYPT 2008](https://doi.org/10.1007/978-3-540-89255-7_27) for the construction and its optimal immunity.
+The improvement is in the leading constant of the certified deficit bound, not a proof that the family is optimal. I credit [Carlet and Feng, ASIACRYPT 2008](https://doi.org/10.1007/978-3-540-89255-7_26) for the construction and its optimal immunity.
 
 ## When adding one quadratic pair preserves immunity rather than raising it
 
