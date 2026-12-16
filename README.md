@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 3 |
+| ✅ Project solutions | 5 |
 | 🔁 Partial or model-specific | 1 |
-| ⬜ To review or work on | 77 |
+| ⬜ To review or work on | 75 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -34,7 +34,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 3. ⬜ **Coset leaders of the first-order Reed–Muller code.** `CAR-13.2.2`
 4. ✅ **Counts of balanced quadratic functions and weights in the dual of second-order Reed–Muller.** `CAR-13.2.3` · [Project proof](solutions/ours/CAR-13.2.3/README.md)
 5. ⬜ **Possible weights and weight distribution of third-order Reed–Muller.** `CAR-13.2.4`
-6. ⬜ **Classification by divisibility of the Walsh spectrum.** `CAR-13.2.5`
+6. ✅ **Classification by divisibility of the Walsh spectrum.** `CAR-13.2.5` · [Project proof](solutions/ours/CAR-13.2.5/README.md)
 7. ⬜ **Secondary constructions using numerical normal forms.** `CAR-13.2.6`
 8. ⬜ **Optimal nonlinearity in odd dimension, including nine variables.** `CAR-13.2.7`
 9. ⬜ **Optimal nonlinearity for balanced functions and Dobbertin's conjecture.** `CAR-13.2.8`
@@ -63,7 +63,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 29. ⬜ **Hyper-bent functions outside the specified partial-spread EA class in more than four variables.** `CAR-13.3.17`
 30. ⬜ **Existence above dimension three when all second derivatives in independent directions are balanced.** `CAR-13.3.18`
 31. ⬜ **Nonquadratic bent members of the positive class C.** `CAR-13.3.19`
-32. ⬜ **A geometric description of plateauedness.** `CAR-13.3.20`
+32. ✅ **A geometric description of plateauedness.** `CAR-13.3.20` · [Project proof](solutions/ours/CAR-13.3.20/README.md)
 
 ### Correlation immunity and resiliency
 
