@@ -7,8 +7,8 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 45 |
-| 🔁 Partial or model-specific | 19 |
+| ✅ Project solutions | 46 |
+| 🔁 Partial or model-specific | 18 |
 | ⬜ To review or work on | 17 |
 <!-- /catalog-counts -->
 
@@ -99,7 +99,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 56. ⬜ **Odd-dimensional APN functions that are not componentwise APN.** `CAR-13.6.12`
 57. ⬜ **Invariance of componentwise APN under inversion and CCZ equivalence.** `CAR-13.6.13`
 58. ✅ **Componentwise Walsh uniformity of Kasami APN functions.** `CAR-13.6.14` · [Project proof](solutions/ours/CAR-13.6.14/README.md)
-59. 🔁 **Constructing EA-inequivalent APN functions with the same gamma function.** `CAR-13.6.15` · [Partial result](solutions/partial/ROUND-15.md)
+59. ✅ **Constructing EA-inequivalent APN functions with the same gamma function.** `CAR-13.6.15` · [No universal construction](solutions/ours/CAR-13.6.15/README.md)
 60. ⬜ **APN permutations in even dimension at least eight.** `CAR-13.6.16`
 61. ✅ **Constructions connecting APN or AB functions with perfect nonlinear functions.** `CAR-13.6.17` · [Project proof](solutions/ours/CAR-13.6.17/README.md)
 62. 🔁 **Classification of APN functions, extended Walsh spectra or nonlinearities.** `CAR-13.6.18` · [Partial result](solutions/partial/CAR-13.6.18/README.md)

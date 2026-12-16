@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [CAR-13.6.15](../solutions/ours/CAR-13.6.15/README.md) is closed negatively in the arbitrary-input scope: the Gold cube has no EA-inequivalent mate in any dimension at least five. The existence of such mates for other inputs is not decided by this proof.
+
 - [Round 34](../solutions/partial/ROUND-34.md): grouped spectral-residue arguments give stronger odd-dimensional nonlinearity bounds (CAR-13.2.9/13.6.1); a shared affine-plane kernel gives a full rank-one-switch exclusion from quadratic APN seeds in dimension seven (CAR-13.6.9/13.6.12). No unrestricted catalog closure.
 
 - [Round 33](../solutions/partial/ROUND-33.md): the 13-variable witness with immunity seven and resiliency five completes the exact minimum dimension for immunity seven at every resiliency order. New one-swap witnesses also determine the minimum at resiliency one and immunities nine and ten. No unrestricted catalog closure.
@@ -80,7 +82,7 @@ Work within the exact parameter range; a small instance alone does not settle a 
 | 12 | `CAR-13.6.6` | Extending the specified APN binomials to trinomials or quadrinomials |
 | 13 | `CAR-13.6.12` | Odd-dimensional APN functions that are not componentwise APN |
 | 14 | `CAR-13.6.13` | Invariance of componentwise APN under inversion and CCZ equivalence |
-| 15 | `CAR-13.6.15` | Constructing EA-inequivalent APN functions with the same gamma function |
+| — | `CAR-13.6.15` | Answered negatively for the requested arbitrary-input construction |
 | 16 | `CAR-13.6.20` | Dimension pairs attaining Nyberg's bound |
 | 17 | `CAR-13.7.9` | Minimum input dimension at specified immunity and resiliency |
 | 18 | `CAR-13.7.10` | Improve the algebraic immunity upper bound for resilient functions |
