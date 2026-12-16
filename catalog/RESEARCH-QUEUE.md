@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 22](../solutions/partial/ROUND-22.md): replacing one or two complete orthogonal blocks in a Kerdock presentation cannot produce a new code. `CAR-13.3.15` remains pending; do not retry those replacement sizes.
+
 - [Round 21](../solutions/partial/ROUND-21.md): no EA-inequivalent differential mates in dimension three; no rank-one differential mates for odd-dimensional quadratic APN functions; Frobenius-copy quadrinomials do not give a new class. These are obstructions, not completions of `CAR-13.6.15` or `CAR-13.6.6` in their constructive scope.
 
 - [Round 20](../solutions/partial/ROUND-20.md): exact minimum dimension at all resiliency orders for immunity 2–6; a linear-structure obstruction to optimal immunity in some odd dimensions. Immunity seven remains pending (maximum rank 4,080/4,096 in the tested construction).
