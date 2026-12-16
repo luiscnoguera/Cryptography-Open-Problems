@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 5 |
-| 🔁 Partial or model-specific | 1 |
-| ⬜ To review or work on | 75 |
+| ✅ Project solutions | 7 |
+| 🔁 Partial or model-specific | 3 |
+| ⬜ To review or work on | 71 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -95,7 +95,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 52. ⬜ **AB classes derived via CCZ equivalence from Kasami, Welch and Niho functions.** `CAR-13.6.8`
 53. ⬜ **AB examples outside the CCZ classes of both power and quadratic functions.** `CAR-13.6.9`
 54. ⬜ **Infinite APN and AB families outside the CCZ classes of both power and quadratic functions.** `CAR-13.6.10`
-55. ⬜ **Componentwise APN examples that are neither AB nor power permutations.** `CAR-13.6.11`
+55. ✅ **Componentwise APN examples that are neither AB nor power permutations.** `CAR-13.6.11` · [Project proof](solutions/ours/CAR-13.6.11/README.md)
 56. ⬜ **Odd-dimensional APN functions that are not componentwise APN.** `CAR-13.6.12`
 57. ⬜ **Invariance of componentwise APN under inversion and CCZ equivalence.** `CAR-13.6.13`
 58. ⬜ **Componentwise Walsh uniformity of Kasami APN functions.** `CAR-13.6.14`
@@ -103,9 +103,9 @@ The source IDs point to the original numbering. These are short descriptions; re
 60. ⬜ **APN permutations in even dimension at least eight.** `CAR-13.6.16`
 61. ⬜ **Constructions connecting APN or AB functions with perfect nonlinear functions.** `CAR-13.6.17`
 62. ⬜ **Classification of APN functions, extended Walsh spectra or nonlinearities.** `CAR-13.6.18`
-63. ⬜ **Existence of differentially 6-uniform functions in the specified dimensions.** `CAR-13.6.19`
-64. ⬜ **Dimension pairs attaining Nyberg's bound.** `CAR-13.6.20`
-65. ⬜ **Infinite families of componentwise Walsh-uniform 4-uniform functions.** `CAR-13.6.21`
+63. 🔁 **Existence of differentially 6-uniform functions in the specified dimensions.** `CAR-13.6.19` · [Quadratic case](solutions/partial/Quadratic-differential-uniformity.md)
+64. 🔁 **Dimension pairs attaining Nyberg's bound.** `CAR-13.6.20` · [Quadratic case](solutions/partial/Quadratic-differential-uniformity.md)
+65. ✅ **Infinite families of componentwise Walsh-uniform 4-uniform functions.** `CAR-13.6.21` · [Project proof](solutions/ours/CAR-13.6.21/README.md)
 66. ⬜ **Classify APN maps given by pairs of equal-degree bivariate homogeneous polynomials.** `CAR-13.6.22`
 
 ### Masked implementations, weight slices and additive combinatorics
