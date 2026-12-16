@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 26](../solutions/partial/ROUND-26.md): `CAR-13.3.9` has an asymptotic count for the full-spread subclass in terms of labelled full spreads, by recovering the spread from almost every colouring; the proportion among all PS functions is not settled. `CAR-13.3.17` excludes counterexamples in dimensions 50, 54, 58, 74, 82 and 94 by iterative prime elimination. The general questions remain open in this catalog.
+
 - `CAR-13.3.17`: [balanced-subgroup proof](../solutions/partial/CAR-13.3.17-balanced-subgroups.md) excludes counterexamples for Mersenne-prime half-dimensions and in dimension 18; dimension 22 leaves only order 69 as a possible non-Dillon exponent orbit. The unrestricted problem remains pending.
 
 - [Round 25](../solutions/partial/ROUND-25.md): ten problems, with the exact CAR-13.5.6 optimum now proved for every even dimension. The [odd-dimensional follow-up](../solutions/partial/CAR-13.5.6/odd-dimensions.md) improves the general lower bound at optimal immunity and rules out whole classes of simple extensions. The odd optimum remains pending; do not rerun the even case.
