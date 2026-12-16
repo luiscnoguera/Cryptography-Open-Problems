@@ -1,0 +1,3 @@
+# CAR-13.6.18: Current monomial spectrum result
+
+**Partial for this catalog entry.** Lukas Kölsch's November 2026 [preprint](https://arxiv.org/abs/2611.18907) reports the complete spectrum and linearity of the Dobbertin monomials. This supplies the missing spectrum among the six currently known APN power families; it neither proves completeness of those six exponent families nor classifies arbitrary APN maps. For the exact extremal coefficient and its nonlinearity consequence see the [catalog deduction for CAR-13.6.5](../../ours/CAR-13.6.5/README.md). The general spectrum problem remains open in this repository. For recent constraints in the quadratic subcase see [Bénéteau, Goluboff, Kölsch and Vaghasiya](https://arxiv.org/abs/2510.12008). No new Lean certificate.

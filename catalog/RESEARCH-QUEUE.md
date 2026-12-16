@@ -62,12 +62,10 @@ Prefer a specific lemma or a rigorous counterexample over a broad search.
 | 26 | `CAR-13.3.17` | Hyper-bent functions outside the specified partial-spread EA class in more than four variables |
 | 27 | `CAR-13.6.1` | Can a square vectorial function in even dimension exceed the specified nonlinearity threshold? |
 | 28 | `CAR-13.6.4` | New APN power exponents or proof of completeness |
-| 29 | `CAR-13.6.5` | Infinite families combining APN with low nonlinearity |
-| 30 | `CAR-13.6.9` | AB examples outside the CCZ classes of both power and quadratic functions |
-| 31 | `CAR-13.6.10` | Infinite APN and AB families outside the CCZ classes of both power and quadratic functions |
-| 32 | `CAR-13.6.16` | APN permutations in even dimension at least eight |
-| 33 | `CAR-13.6.17` | Constructions connecting APN or AB functions with perfect nonlinear functions |
-| 34 | `CAR-13.6.18` | Classification of APN functions, extended Walsh spectra or nonlinearities |
+| 29 | `CAR-13.6.9` | AB examples outside the CCZ classes of both power and quadratic functions |
+| 30 | `CAR-13.6.10` | Infinite APN and AB families outside the CCZ classes of both power and quadratic functions |
+| 31 | `CAR-13.6.16` | APN permutations in even dimension at least eight |
+| 32 | `CAR-13.6.18` | Classification of APN functions, extended Walsh spectra or nonlinearities |
 
 ## Later: implementations and foundations
 
@@ -75,13 +73,13 @@ Review exact models, assumptions, and known barriers before attempting general r
 
 | Order | Source ID | Problem |
 |---:|---|---|
-| 35 | `CAR-13.7.2` | Uniform order n−1 threshold implementation of finite-field inversion |
-| 36 | `SIM15-06` | Near-quadratic parallel amortized space-time lower bound for scrypt |
-| 37 | `SIM15-04` | Interactive proofs for deterministic time-space computations with the specified resource bounds |
-| 38 | `SIM15-08` | Do statistical and perfect zero-knowledge classes coincide? |
-| 39 | `SIM15-01` | Derive one-way permutations from worst-case lattice hardness |
-| 40 | `SIM15-03` | Indistinguishability obfuscation from LWE alone |
-| 41 | `SIM15-07` | A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms |
+| 33 | `CAR-13.7.2` | Uniform order n−1 threshold implementation of finite-field inversion |
+| 34 | `SIM15-06` | Near-quadratic parallel amortized space-time lower bound for scrypt |
+| 35 | `SIM15-04` | Interactive proofs for deterministic time-space computations with the specified resource bounds |
+| 36 | `SIM15-08` | Do statistical and perfect zero-knowledge classes coincide? |
+| 37 | `SIM15-01` | Derive one-way permutations from worst-case lattice hardness |
+| 38 | `SIM15-03` | Indistinguishability obfuscation from LWE alone |
+| 39 | `SIM15-07` | A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms |
 
 ## Already answered
 
@@ -131,3 +129,5 @@ Not part of the active queue. See the [project proofs](../solutions/ours/README.
 | — | `CAR-13.2.4` | Possible weights and weight distribution of third-order Reed–Muller |
 | — | `CAR-13.5.4` | Efficient functions with good algebraic immunity, fast algebraic immunity and nonlinearity |
 | — | `CAR-13.7.1` | Classify functions admitting uniform higher-order threshold implementations |
+| — | `CAR-13.6.5` | Infinite families combining APN with low nonlinearity |
+| — | `CAR-13.6.17` | Constructions connecting APN or AB functions with perfect nonlinear functions |
