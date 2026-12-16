@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 48](../solutions/partial/ROUND-48.md): the December 2026 revision of Cohn–de Laat–Leijenhorst excludes new codes at lengths 16 and 64 and reduces arbitrary candidates at lengths 256 and 1024 to complete real MUBs. A new derivative-support and cubic-incidence argument excludes nonquadratic completions retaining all but seven quadratic Kerdock cosets in every even dimension at least six. The original existence question is still open here.
+
 - [Round 47](../solutions/partial/ROUND-47.md): puncture rigidity for any two coordinates of a self-complementary Kerdock-parameter code in even dimension at least six, and for any affinely independent set of fewer than half the input dimension in a Reed–Muller-coset code. Reconstructs the missing Hamming cube via restricted Hadamard spectral gaps. No unrestricted closure of CAR-13.3.15.
 
 - [Round 46](../solutions/partial/ROUND-46.md): every self-complementary code with Kerdock parameters in even dimension at least four is uniquely determined by any single-coordinate puncture, up to the sign of the missing coordinate. The min-distance switching graph is connected. Arbitrary multi-coordinate changes remain open; no closure of CAR-13.3.15.
