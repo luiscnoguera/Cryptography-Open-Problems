@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 7 |
+| ✅ Project solutions | 9 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 71 |
+| ⬜ To review or work on | 69 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -35,12 +35,12 @@ The source IDs point to the original numbering. These are short descriptions; re
 4. ✅ **Counts of balanced quadratic functions and weights in the dual of second-order Reed–Muller.** `CAR-13.2.3` · [Project proof](solutions/ours/CAR-13.2.3/README.md)
 5. ⬜ **Possible weights and weight distribution of third-order Reed–Muller.** `CAR-13.2.4`
 6. ✅ **Classification by divisibility of the Walsh spectrum.** `CAR-13.2.5` · [Project proof](solutions/ours/CAR-13.2.5/README.md)
-7. ⬜ **Secondary constructions using numerical normal forms.** `CAR-13.2.6`
+7. ✅ **Secondary constructions using numerical normal forms.** `CAR-13.2.6` · [Project proof](solutions/ours/CAR-13.2.6/README.md)
 8. ⬜ **Optimal nonlinearity in odd dimension, including nine variables.** `CAR-13.2.7`
 9. ⬜ **Optimal nonlinearity for balanced functions and Dobbertin's conjecture.** `CAR-13.2.8`
 10. ⬜ **Better nonlinearity bounds for vectorial functions in the two specified dimension ranges.** `CAR-13.2.9`
 11. ⬜ **Classify equality in the specified third- and fourth-Walsh-moment identities.** `CAR-13.2.10`
-12. ⬜ **Transforms obtained from individual bits of numerical normal-form coefficients.** `CAR-13.2.11`
+12. ✅ **Transforms obtained from individual bits of numerical normal-form coefficients.** `CAR-13.2.11` · [Project proof](solutions/ours/CAR-13.2.11/README.md)
 
 ### Bent and plateaued functions
 
