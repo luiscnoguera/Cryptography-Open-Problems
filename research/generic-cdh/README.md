@@ -56,13 +56,35 @@ follows from this certificate.
 
 `GenericCDH.lean` proves expression normalization, the affine collision bound,
 the mixed-term bound, and the finite union bound for each fixed symbolic trace.
-The random-label coupling above is a written argument, not formalized in Lean.
-The general finite-field counting lemma specializes to the prime field.
+`AdaptiveCDH.lean` formalizes decision trees whose tests compare obtainable
+affine expressions. It proves three additional steps:
+
+- Evaluation and symbolic execution choose the same output unless an unequal
+  pair tested on the symbolic path has equal evaluations.
+- Counting those exceptional inputs together with the symbolic output's wins
+  bounds the success count of the full adaptive tree. The inputs are never
+  conditioned on the absence of a collision.
+- The uniform bound also holds for the aggregate success count when a finite
+  strategy seed and a field-input pair are sampled independently and uniformly.
+  Dividing by the number of seeds times p² gives the probability bound when the
+  seed set is nonempty. The bound is parameterized by the number of distinct
+  pairs tested on the symbolic path. For the group-query bound in the written
+  proof, comparisons can be oriented consistently and cached, giving at most
+  binom(q + 3, 2) such pairs.
+
+`LabelSampling.lean` proves the local deferred-sampling symmetry: swapping
+two unused labels bijects the sets of encoding permutations for the two
+candidate answers, while preserving all previous assignments. This supplies
+the equal-fiber step in the lazy-sampling argument. The full coupling of the
+two runs, including their marginal distributions, and the query-budget
+translation remain written arguments. The tree theorem does not assume that
+arbitrary real coordinates can be modeled by these equality tests. The general
+finite-field counting lemmas specialize to the prime field.
 
 With Lean and mathlib pinned to v4.19.0, from this directory run:
 
     lake exe cache get
     lake build
 
-The two main theorems print their axiom dependencies. No added axioms or
+The main theorems print their axiom dependencies. No added axioms or
 `sorry` are used. The standalone package leaves the root build unchanged.
