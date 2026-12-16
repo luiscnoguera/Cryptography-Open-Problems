@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 23 |
+| ✅ Project solutions | 26 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 55 |
+| ⬜ To review or work on | 52 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -47,7 +47,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 13. ⬜ **Classify cubic bent functions and extend the classification to plateaued functions.** `CAR-13.3.1`
 14. ✅ **Lower bounds on counts of bent and plateaued functions.** `CAR-13.3.2` · [Project proof](solutions/ours/CAR-13.3.2/README.md)
 15. ✅ **Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions?.** `CAR-13.3.3` · [Public preprint answer](https://arxiv.org/abs/2610.32239v1)
-16. ⬜ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4`
+16. ✅ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4` · [Project proof](solutions/ours/CAR-13.3.4/README.md)
 17. ⬜ **Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant.** `CAR-13.3.5`
 18. ✅ **Classification of self-dual bent functions.** `CAR-13.3.6` · [Project proof](solutions/ours/CAR-13.3.6/README.md)
 19. ✅ **Algebraic normal forms or trace descriptions of partial-spread bent functions.** `CAR-13.3.7` · [Project proof](solutions/ours/CAR-13.3.7/README.md)
@@ -87,11 +87,11 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 45. ⬜ **Can a square vectorial function in even dimension exceed the specified nonlinearity threshold?.** `CAR-13.6.1`
 46. ⬜ **Existence of nonquadratic crooked functions.** `CAR-13.6.2`
-47. ⬜ **New CCZ classes of APN functions from algebraic normal forms.** `CAR-13.6.3`
+47. ✅ **New CCZ classes of APN functions from algebraic normal forms.** `CAR-13.6.3` · [Project proof](solutions/ours/CAR-13.6.3/README.md)
 48. ⬜ **New APN power exponents or proof of completeness.** `CAR-13.6.4`
 49. ⬜ **Infinite families combining APN with low nonlinearity.** `CAR-13.6.5`
 50. ⬜ **Extending the specified APN binomials to trinomials or quadrinomials.** `CAR-13.6.6`
-51. ⬜ **Systematic alternatives to switching for secondary APN, AB and 4-uniform constructions.** `CAR-13.6.7`
+51. ✅ **Systematic alternatives to switching for secondary APN, AB and 4-uniform constructions.** `CAR-13.6.7` · [Project proof](solutions/ours/CAR-13.6.7/README.md)
 52. ✅ **AB classes derived via CCZ equivalence from Kasami, Welch and Niho functions.** `CAR-13.6.8` · [Project proof](solutions/ours/CAR-13.6.8/README.md)
 53. ⬜ **AB examples outside the CCZ classes of both power and quadratic functions.** `CAR-13.6.9`
 54. ⬜ **Infinite APN and AB families outside the CCZ classes of both power and quadratic functions.** `CAR-13.6.10`
