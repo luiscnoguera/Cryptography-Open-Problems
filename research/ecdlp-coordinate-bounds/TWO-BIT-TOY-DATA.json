@@ -1,0 +1,132 @@
+[
+  {
+    "p": 29,
+    "A": 1,
+    "B": 12,
+    "N": 23,
+    "maxMixedNumerator": 17,
+    "maxCorrect": 22,
+    "enumerated": 11132,
+    "sampleChecks": 4
+  },
+  {
+    "p": 43,
+    "A": 0,
+    "B": 7,
+    "N": 31,
+    "maxMixedNumerator": 23,
+    "maxCorrect": 27,
+    "enumerated": 27900,
+    "sampleChecks": 4
+  },
+  {
+    "p": 59,
+    "A": 1,
+    "B": 13,
+    "N": 67,
+    "maxMixedNumerator": 39,
+    "maxCorrect": 53,
+    "enumerated": 291852,
+    "sampleChecks": 4
+  },
+  {
+    "p": 83,
+    "A": 1,
+    "B": 7,
+    "N": 79,
+    "maxMixedNumerator": 33,
+    "maxCorrect": 57,
+    "enumerated": 480636,
+    "sampleChecks": 4
+  },
+  {
+    "p": 101,
+    "A": 1,
+    "B": 46,
+    "N": 109,
+    "maxMixedNumerator": 53,
+    "maxCorrect": 81,
+    "enumerated": 1271376,
+    "sampleChecks": 4
+  },
+  {
+    "p": 127,
+    "A": 0,
+    "B": 29,
+    "N": 109,
+    "maxMixedNumerator": 47,
+    "maxCorrect": 80,
+    "enumerated": 1271376,
+    "sampleChecks": 4
+  },
+  {
+    "p": 149,
+    "A": 1,
+    "B": 15,
+    "N": 151,
+    "maxMixedNumerator": 55,
+    "maxCorrect": 103,
+    "enumerated": 3397500,
+    "sampleChecks": 4
+  },
+  {
+    "p": 181,
+    "A": 0,
+    "B": 18,
+    "N": 163,
+    "maxMixedNumerator": 75,
+    "maxCorrect": 119,
+    "enumerated": 4277772,
+    "sampleChecks": 4
+  },
+  {
+    "p": 211,
+    "A": 0,
+    "B": 2,
+    "N": 199,
+    "maxMixedNumerator": 65,
+    "maxCorrect": 132,
+    "enumerated": 7801596,
+    "sampleChecks": 4
+  },
+  {
+    "p": 257,
+    "A": 1,
+    "B": 7,
+    "N": 281,
+    "maxMixedNumerator": 77,
+    "maxCorrect": 179,
+    "enumerated": 22030400,
+    "sampleChecks": 4
+  },
+  {
+    "p": 307,
+    "A": 1,
+    "B": 6,
+    "N": 331,
+    "maxMixedNumerator": 85,
+    "maxCorrect": 208,
+    "enumerated": 36045900,
+    "sampleChecks": 4
+  },
+  {
+    "p": 401,
+    "A": 1,
+    "B": 16,
+    "N": 379,
+    "maxMixedNumerator": 95,
+    "maxCorrect": 237,
+    "enumerated": 54153036,
+    "sampleChecks": 4
+  },
+  {
+    "p": 503,
+    "A": 1,
+    "B": 12,
+    "N": 523,
+    "maxMixedNumerator": 131,
+    "maxCorrect": 332,
+    "enumerated": 142509132,
+    "sampleChecks": 4
+  }
+]
