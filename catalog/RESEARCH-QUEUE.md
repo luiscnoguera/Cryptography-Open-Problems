@@ -6,7 +6,7 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
-- [Round 25](../solutions/partial/ROUND-25.md): ten problems, with the exact CAR-13.5.6 optimum now proved for every even dimension. The odd-dimensional optimum remains pending; do not rerun the even case.
+- [Round 25](../solutions/partial/ROUND-25.md): ten problems, with the exact CAR-13.5.6 optimum now proved for every even dimension. The [odd-dimensional follow-up](../solutions/partial/CAR-13.5.6/odd-dimensions.md) improves the general lower bound at optimal immunity and rules out whole classes of simple extensions. The odd optimum remains pending; do not rerun the even case.
 
 - [Round 24](../solutions/partial/ROUND-24.md): ten additional questions, including a uniform reduction of the leading hyper-nonlinearity deficit coefficient in `CAR-13.5.3`, a proof excluding nonquadratic crooked functions through dimension six, and a follow-up obstruction for semilinear inverse slices in `CAR-13.6.20`. The general endpoints remain pending.
 
