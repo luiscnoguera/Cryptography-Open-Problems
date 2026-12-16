@@ -2,7 +2,7 @@
 
 **Author: Luis Noguera.**
 
-[Exact optimum in every even dimension](even-dimensions.md): \(2^{n-1}-2^{n/2-1}\), attained at optimal algebraic immunity. The odd-dimensional part remains open in the catalog.
+[Exact optimum in every even dimension](even-dimensions.md): \(2^{n-1}-2^{n/2-1}\), attained at optimal algebraic immunity. The odd-dimensional part remains open in the catalog. [Odd-dimensional lower bound and construction obstructions](odd-dimensions.md).
 
 Let $e=\lceil n/2\rceil$ and evaluate $L$ by the [shared explicit polynomial](../ImmunityWalshProfiles.md). Then
 \[
