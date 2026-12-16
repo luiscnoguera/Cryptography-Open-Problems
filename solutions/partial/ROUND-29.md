@@ -1,0 +1,60 @@
+# Round 29: How many points must change to lower the degree?
+
+**Deductions by Luis Noguera.** This continues the one-exchange construction in [Round 28](ROUND-28.md) for [Carlet §13.7.9](https://www.math.univ-paris13.fr/~carlet/book-fcts-Bool-vect-crypt-codes.pdf#page=520). It gives an exact Hamming-distance theorem in every dimension and proves a barrier to increasing resilience by small repairs. It is not a determination of the unrestricted immunity–resilience trade-off.
+
+Let \(K=\mathbb F_{2^n}\), \(n\ge3\), let \(\alpha\) be primitive, and let \(S=\{\alpha^j:0\le j<2^{n-1}\}\). Denote its indicator by \(f\) and write \(\mathrm{RM}(r,n)\) for the Boolean functions of degree at most \(r\). Then
+\[
+\boxed{d_H(f,\mathrm{RM}(n-2,n))=2,\qquad
+d_H(f,\mathrm{RM}(n-3,n))=2\lceil n/2\rceil.}
+\]
+The same equalities hold for every translated interval of exponents with the same length, and after any multiplicative power permutation of the input. The target functions in the displayed minima need not be balanced or have large immunity.
+
+## 1. Moment obstruction for arbitrary order
+
+Fix \(1\le t\le n-2\) and write \(d=\lfloor t/2\rfloor\). Let \(E\) consist of the positive exponents of binary weight at most \(d\). When \(t\) is odd also include the exponents of weight \(d+1\) containing a fixed bit. Its size is
+\[
+r_t=\sum_{j=1}^{\lfloor t/2\rfloor}\binom nj
+ +\mathbf1_{t\ {\rm odd}}\binom{n-1}{\lfloor t/2\rfloor}.
+\]
+Every \(e+e'\), \(e,e'\in E\), has binary weight at most \(t\). The only nontrivial case is two exponents of weight \(d+1\), where their shared bit forces at least one carry and reduces the weight by at least one. Thus \(0<e+e'<2(2^n-1)\) is not divisible by \(2^n-1\): that interval contains just one positive multiple, which has binary weight \(n>t\).
+
+For an exponent \(k\) not divisible by \(2^n-1\), set \(\beta=\alpha^{2^{n-1}}\). Because \(\beta^2=\alpha\), the power sum over the seed is
+\[
+S_k=\sum_{x\in S}x^k
+=\frac{1+\beta^k}{1+\alpha^k}=\frac1{1+\beta^k}.
+\]
+Consequently \(C=(S_{e+e'})_{e,e'\in E}\) has rank \(r_t\) over \(K\). Here is a short proof of this Cauchy-matrix fact: set \(b_e=\beta^e\). The \(b_e\) are distinct, nonzero, and no \(b_e b_{e'}\) is one. A linear relation between the columns means the rational function \(\sum_e c_e/(1+b_e Z)\) vanishes at all \(r_t\) points \(b_{e'}\). Its common numerator has degree at most \(r_t-1\), so is zero identically. Evaluate that numerator at \(b_e^{-1}\) to see that every \(c_e=0\).
+
+Now let \(g\) have degree at most \(n-t-1\) and write \(\Delta=\{x:f(x)\ne g(x)\}\). For each \(k=e+e'\) in the matrix, \(x^k\), as a field-valued Boolean polynomial, has degree at most \(t\) by the binomial weight bound and linearity of Frobenius. Thus \(\sum_{x\in K}g(x)x^k=0\): summing each squarefree monomial of degree below \(n\) gives zero in characteristic two. Hence
+\[
+C=\sum_{x\in\Delta}(x^e)_{e\in E}(x^{e'})_{e'\in E}^{\mathsf T}.
+\]
+Each changed point contributes rank at most one. Also both functions have even weight, so the number of changes is even. This proves
+\[
+\boxed{d_H(f,\mathrm{RM}(n-t-1,n))\ge 2\lceil r_t/2\rceil.}
+\]
+By Siegenthaler's degree bound this also applies to \(t\)-resilient functions for \(t\le n-2\), in every input affine coordinate system, since degree is invariant under affine changes of the input. For \(t=2\) it rules out repairing the seed by one exchange, without enumerating exchanges. For \(t=5\) and \(n=13\) the lower bound is **158 changed points**, or at least 79 exchanges if balancedness is preserved. It does not rule out a construction far from the seed.
+
+## 2. Sharpness for the first two degree drops
+
+Write \(x\) in any fixed binary basis as a column vector. The first moment of the seed is the nonzero vector representing \(1/(1+\beta)\). Change any two points whose difference is this vector. Their changes cancel the first moment, and the even number of changes preserves weight parity. These are exactly the conditions for degree at most \(n-2\), by the monomial description of the dual Reed–Muller code, or by expanding each top-degree ANF coefficient as a sum over a coordinate subspace. The lower bound with \(t=1\) is 2. One can choose an actual exchange: invariance of \(S\) under translation by its nonzero first moment would partition it into \(|S|/2\) pairs of that difference, whose sum is zero because \(|S|/2\) is even.
+
+For the second drop let \(M=\sum_{x\in S}x x^{\mathsf T}\) in binary coordinates. It is invertible: the field matrix from §1 with \(E=\{1,2,\ldots,2^{n-1}\}\) (successive powers of two) is obtained from \(M\) by congruence with the Moore matrix of the chosen binary basis. The Moore matrix is invertible because a nonzero linearized polynomial of degree at most \(2^{n-1}\) cannot vanish on a binary basis and hence on all \(2^n\) points. Moreover \(M\) is nonalternating, as its diagonal is the nonzero first-moment vector.
+
+An invertible nonalternating symmetric matrix over \(\mathbb F_2\) has an orthonormal basis for its bilinear form. Inductively split off vectors of self-pairing 1. If the remaining space becomes alternating, split off a hyperbolic pair \(v,w\) and combine it with an existing norm-one vector \(u\). The vectors \(u+v,u+w,u+v+w\) are orthonormal and span the same space. Continue through the alternating complement. For the resulting basis \(u_i\), set \(x_i=M u_i\); then \(\sum_{i=1}^n x_i x_i^{\mathsf T}=M\). The \(x_i\) are independent and nonzero. Change all \(n\) points \(x_i\), and also zero if \(n\) is odd. The new function has even weight and zero moment matrix, which cancels every moment of degrees one and two. By binary Reed–Muller duality, its degree is at most \(n-3\). This attains the lower bound for \(t=2\).
+
+Multiplying the interval by a nonzero scalar rescales each row and column of the field moment matrix and is also a binary linear input change. A power permutation takes a half interval to a half interval for another primitive generator. The theorem therefore applies in both cases.
+
+[Exact checks](round-29/check-degree-distance.js) construct the repairs in 13 field presentations between dimensions 3 and 17 and recompute the resulting algebraic degree by a Möbius transform. The equalities themselves follow from the written proof, not the finite checks.
+
+## 3. A closest repair that also retains optimal immunity
+
+In dimension 13, use \(X^{13}+X^4+X^3+X+1\) and the same encoding as [Round 28](ROUND-28.md). An exact minimum-cost repair of size 14 is
+\[
+\{3872,1909,7631,1795,4226,7971,7037,4284,3065,5987,5721,11,7217,4902\}.
+\]
+This repair is balanced, has degree 10, and has optimal algebraic immunity 7: I computed both binary degree-six evaluation ranks directly, obtaining \(4096,4096\). The target degree is necessary for 2-resiliency, not sufficient. In fact the Walsh analysis below checks whether these necessary conditions leave room for 2-resiliency at this distance from the original seed.
+
+## Attribution
+
+I credit Carlet and Feng for the half-interval construction, Siegenthaler for the degree restriction on resilient functions, and [Méaux, *Extended Resilience and Walsh-Support Constructions*](https://orbilu.uni.lu/handle/10993/68891) for related work on local Walsh-support modifications. The argument here uses a full-rank finite-field moment matrix to certify a minimum number of modifications, with an attaining construction for the first two degree drops. I make no claim of priority.
