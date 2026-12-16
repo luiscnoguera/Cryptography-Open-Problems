@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 32](../solutions/partial/ROUND-32.md): complete dimension-12 classification for CAR-13.3.17 by a cyclic divisibility and period certificate. Dimension 8 independently replayed. The general existence question remains unclosed.
+
 - [CAR-13.3.19](../solutions/ours/CAR-13.3.19/README.md) is answered affirmatively: a signed reciprocal certificate gives a degree-six bent norm lift on 12 inputs, and the same certificate extends to all multiples of 12.
 
 - [Round 30](../solutions/partial/ROUND-30.md): exact scalar differential uniformity 20 at (5,1) and only 68 or 70 left at (7,1) for `CAR-13.6.20`; new correlation-immunity monotonicity bands (`CAR-13.4.4`); distance and degree-rank restrictions on six-variable candidates (`CAR-13.6.1`). No unrestricted closure.
