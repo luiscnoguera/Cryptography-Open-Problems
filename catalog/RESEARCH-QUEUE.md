@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 46](../solutions/partial/ROUND-46.md): every self-complementary code with Kerdock parameters in even dimension at least four is uniquely determined by any single-coordinate puncture, up to the sign of the missing coordinate. The min-distance switching graph is connected. Arbitrary multi-coordinate changes remain open; no closure of CAR-13.3.15.
+
 - [Round 45](../solutions/partial/ROUND-45.md): elementary six-variable scalar fourth-moment bounds and a necessary condition for a square map of nonlinearity at least 25: the even-weight mask hyperplane must have nonzero first support-moment rank. The rank-positive case remains; no catalog closure.
 
 - [CAR-13.3.18](../solutions/ours/CAR-13.3.18/README.md) is now closed negatively for every dimension above three: mixed Walsh products give a character normalization modulo four, and integer coefficient valuations force dimension three.
