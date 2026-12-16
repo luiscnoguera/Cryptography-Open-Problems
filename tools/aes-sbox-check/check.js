@@ -2,6 +2,9 @@
 'use strict';
 
 const fs = require('node:fs');
+const path = require('node:path');
+const {StringDecoder} = require('node:string_decoder');
+const {once} = require('node:events');
 const { createHash } = require('node:crypto');
 const { parseArgs } = require('node:util');
 
@@ -91,34 +94,100 @@ function readFileBounded(file) {
   }
 }
 
-const usage = 'Usage: node check.js [--inverse] [--format hex|json|raw] [--json] TABLE_FILE';
+const usage = 'Usage: node check.js [--inverse] [--format hex|json|raw] [--json] TABLE_FILE\n' +
+  '       node check.js [--inverse] [--format hex|json|raw] [--json] --batch MANIFEST';
+
+function verify(file, options) {
+  return compare(parse(readFileBounded(file), options.format), options.inverse);
+}
+
+function describe(result) {
+  if (result.match) return 'MATCH: all 256 entries match ' + result.reference + '.';
+  const x = result.firstMismatch;
+  return 'MISMATCH: ' + result.mismatchCount + '/256 entries differ from ' + result.reference +
+    '.\nFirst difference at ' + x.input + ': expected ' + x.expected + ', observed ' + x.observed + '.';
+}
+
+async function output(record, json, human) {
+  if (!process.stdout.write((json ? JSON.stringify(record) : human) + '\n')) {
+    await once(process.stdout, 'drain');
+  }
+}
+
+function* manifestLines(fd) {
+  const decode = new StringDecoder('utf8'), bytes = Buffer.alloc(16384);
+  let rest = '';
+  for (;;) {
+    const size = fs.readSync(fd, bytes, 0, bytes.length, null);
+    const lines = (rest + (size ? decode.write(bytes.subarray(0, size)) : decode.end())).split('\n');
+    rest = lines.pop();
+    if (!size && rest) lines.push(rest);
+    for (const line of lines) {
+      if (Buffer.byteLength(line) > 65536) throw new Error('Manifest line exceeded 64 KiB.');
+      yield line.endsWith('\r') ? line.slice(0, -1) : line;
+    }
+    if (!size) return;
+    if (Buffer.byteLength(rest) > 65536) throw new Error('Manifest line exceeded 64 KiB.');
+  }
+}
+
+async function batch(manifest, options) {
+  const counts = {match: 0, mismatch: 0, invalid: 0};
+  const fd = fs.openSync(manifest, fs.constants.O_RDONLY | fs.constants.O_NONBLOCK);
+  try {
+    if (!fs.fstatSync(fd).isFile()) throw new Error('Use a regular manifest file.');
+    let lineNumber = 0;
+    for (const line of manifestLines(fd)) {
+      lineNumber++;
+      if (line === '') continue;
+      const file = path.resolve(path.dirname(manifest), line);
+      let record;
+      try {
+        const result = verify(file, options);
+        record = {status: result.match ? 'match' : 'mismatch', ...result};
+      } catch (error) {
+        record = {status: 'invalid', error: error.message};
+      }
+      counts[record.status]++;
+      await output({type: 'table', line: lineNumber, file, ...record}, options.json,
+        JSON.stringify(file) + ': ' + (record.error ?? describe(record)));
+    }
+    const total = counts.match + counts.mismatch + counts.invalid;
+    if (total === 0) throw new Error('The manifest lists no table files.');
+    await output({type: 'summary', total, ...counts}, options.json,
+      'TOTAL: ' + total + '; matched: ' + counts.match + '; mismatched: ' + counts.mismatch +
+      '; invalid: ' + counts.invalid + '.');
+    return counts.invalid ? 2 : counts.mismatch ? 1 : 0;
+  } finally {
+    fs.closeSync(fd);
+  }
+}
+
+async function main() {
+  const {values, positionals} = parseArgs({
+    allowPositionals: true,
+    options: {
+      inverse: {type: 'boolean'}, format: {type: 'string', default: 'hex'},
+      json: {type: 'boolean'}, help: {type: 'boolean', short: 'h'},
+      batch: {type: 'string'},
+    },
+  });
+  if (values.help) { console.log(usage); return 0; }
+  if (!['hex', 'json', 'raw'].includes(values.format)) throw new Error('Use --format hex, json, or raw.');
+  if (values.batch !== undefined) {
+    if (positionals.length !== 0) throw new Error('Use --batch or a single table file, not both.');
+    return batch(path.resolve(values.batch), values);
+  }
+  if (positionals.length !== 1) throw new Error('Provide one local table file.');
+  const result = verify(positionals[0], values);
+  await output(result, values.json, describe(result));
+  return result.match ? 0 : 1;
+}
 
 if (require.main === module) {
-  try {
-    const { values, positionals } = parseArgs({
-      allowPositionals: true,
-      options: {
-        inverse: { type: 'boolean' }, format: { type: 'string', default: 'hex' },
-        json: { type: 'boolean' }, help: { type: 'boolean', short: 'h' },
-      },
-    });
-    if (values.help) {
-      console.log(usage);
-    } else {
-      if (positionals.length !== 1) throw new Error('Provide one local table file.');
-      const result = compare(parse(readFileBounded(positionals[0]), values.format), values.inverse);
-      if (values.json) console.log(JSON.stringify(result));
-      else if (result.match) console.log(`MATCH: all 256 entries match ${result.reference}.`);
-      else {
-        const x = result.firstMismatch;
-        console.log(`MISMATCH: ${result.mismatchCount}/256 entries differ from ${result.reference}.`);
-        console.log(`First difference at ${x.input}: expected ${x.expected}, observed ${x.observed}.`);
-      }
-      process.exitCode = result.match ? 0 : 1;
-    }
-  } catch (err) {
+  main().then(code => { process.exitCode = code; }).catch(err => {
     console.error(err.message);
     console.error(usage);
     process.exitCode = 2;
-  }
+  });
 }

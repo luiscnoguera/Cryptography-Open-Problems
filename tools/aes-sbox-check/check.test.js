@@ -77,6 +77,42 @@ try {
   const bad = spawnSync(process.execPath, [cli, path.join(dir, 'does-not-exist')], {encoding:'utf8'});
   assert.equal(bad.status, 2);
   tests++;
+
+  const manifest = path.join(dir, 'manifest.txt');
+  const badPath = path.join(dir, 'missing table');
+  fs.writeFileSync(path.join(dir, 'good table'), prettyHex);
+  fs.writeFileSync(path.join(dir, 'bad table'), oneByte.toString('hex'));
+  function batchRun(list, code, args = ['--json']) {
+    fs.writeFileSync(manifest, list);
+    const r = spawnSync(process.execPath, [cli, '--batch', manifest, ...args],
+      {encoding:'utf8', cwd:os.tmpdir(), maxBuffer:2 ** 21});
+    assert.equal(r.status, code, r.error || r.stderr || r.stdout);
+    tests++;
+    return r;
+  }
+  function records(r) { return r.stdout.trim().split('\n').map(JSON.parse); }
+  assert.deepEqual(records(batchRun('good table', 0)).at(-1),
+    {type:'summary', total:1, match:1, mismatch:0, invalid:0});
+  const mixed = records(batchRun('good table\r\n\r\nbad table\r\nmissing table', 2));
+  assert.deepEqual(mixed.map(r => r.status), ['match', 'mismatch', 'invalid', undefined]);
+  assert.equal(mixed[1].line, 3);
+  assert.equal(mixed[1].firstMismatch.input, '0x53');
+  assert.equal(mixed[2].file, badPath);
+  assert.deepEqual(mixed[3], {type:'summary', total:3, match:1, mismatch:1, invalid:1});
+  assert.match(batchRun('bad table\n', 1, []).stdout, /TOTAL: 1; matched: 0; mismatched: 1; invalid: 0/);
+  batchRun('\n', 2);
+  batchRun('x'.repeat(65537), 2);
+  fs.writeFileSync(path.join(dir, 'táble'), prettyHex);
+  assert.equal(records(batchRun('\n'.repeat(16382) + 'táble\n', 0))[0].line, 16383);
+  batchRun('good table\n', 2, ['--format', 'unknown']);
+  batchRun('good table\n', 2, [fixture]);
+  fs.writeFileSync(path.join(dir, 'inverse'), inverse);
+  assert.equal(records(batchRun('inverse\n', 0, ['--json', '--inverse', '--format', 'raw']))[0].reference,
+    'AES InvSubBytes');
+  const large = records(batchRun('good table\n'.repeat(999) + 'bad table\n', 1));
+  assert.equal(large.length, 1001);
+  assert.deepEqual(large.at(-1), {type:'summary', total:1000, match:999, mismatch:1, invalid:0});
+
   console.log(`PASS: ${tests} CLI cases, including an altered table with identical differential spectrum.`);
 } finally {
   fs.rmSync(dir, {recursive:true, force:true});

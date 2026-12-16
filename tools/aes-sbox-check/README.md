@@ -16,6 +16,14 @@ I include the [8-bit research table](../../research/eight-bit-extension/permutat
 node tools/aes-sbox-check/check.test.js
 ```
 
+## Batch checking
+
+```sh
+node tools/aes-sbox-check/check.js --batch tables.txt --json > results.jsonl
+```
+
+List one local table path per line in the manifest. Relative paths resolve against the manifest's directory. Empty lines are skipped. The manifest is UTF-8, with a 64 KiB limit per line. Use one format and direction per batch. The checker streams one result per table in manifest order, then a summary; with `--json` these are newline-delimited JSON records. One bad table does not stop the rest of the batch. The aggregate exit code is **2** if any input is invalid, otherwise **1** if any table differs, otherwise **0**. An empty or unreadable manifest also exits **2**. Single-file output is unchanged.
+
 ## Scope
 
 A mismatch means the supplied **logical mapping** differs from that reference. First check the export, ordering, and whether the input represents the forward or inverse function. Raw lookup constants stored in an internal encoding are not necessarily the logical S-box. A match says nothing about an unobserved hardware or software path, what is actually shipped, or whether a complete cipher or API is secure. For a supplied build and path, combine this check with official known-answer vectors and provenance verification. This tool does not read executable code, extract tables, contact networks, or handle secret material.
