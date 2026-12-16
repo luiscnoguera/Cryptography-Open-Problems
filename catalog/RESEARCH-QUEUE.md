@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 45](../solutions/partial/ROUND-45.md): elementary six-variable scalar fourth-moment bounds and a necessary condition for a square map of nonlinearity at least 25: the even-weight mask hyperplane must have nonzero first support-moment rank. The rank-positive case remains; no catalog closure.
+
 - [CAR-13.3.18](../solutions/ours/CAR-13.3.18/README.md) is now closed negatively for every dimension above three: mixed Walsh products give a character normalization modulo four, and integer coefficient valuations force dimension three.
 
 - [Round 43](../solutions/partial/ROUND-43.md): for every admissible 12-input parent of the degree-four-extension APN binomial, any nonzero binary-linear perturbation through the relative norm to the 64-element subfield destroys APNness (all six norm Frobenius monomials simultaneously). Other sparse supports and higher dimensions remain pending for CAR-13.6.6.
