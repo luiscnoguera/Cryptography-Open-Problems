@@ -24,3 +24,5 @@ As in the smaller example, count unordered pairs with prescribed input and outpu
 For the separate \(8\to6\) problem, the original two-coordinate quotient test did not succeed on the three APN monomial graphs \(x^3,x^9,x^{57}\) in \(\mathbb F_{256}\). I checked all suitable 2-planes up to the scaling symmetry \((x,y)\mapsto(sx,s^d y)\); each had a whole translate in the graph's pair-sum set. Thus these three APN graphs do not work through that particular quotient method, even after a coordinate change. This is not a nonexistence result for \(8\to6\).
 
 As a separate exact check, projecting this particular 8-bit permutation to six bits was also insufficient: across all 10,795 two-dimensional output kernels the smallest resulting uniformity was 14 (attained for nine kernels). This is a result about this permutation only.
+
+For a production-oriented reading of what this example does and does not establish, see [Cryptographic design guardrails](DESIGN-GUARDRAILS.md).
