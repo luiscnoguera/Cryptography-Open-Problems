@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 20 |
+| ✅ Project solutions | 23 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 58 |
+| ⬜ To review or work on | 55 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -31,7 +31,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 ### Boolean and vectorial functions, Reed–Muller codes
 
 2. ⬜ **Minimum numerical degree for Boolean functions that depend on every input.** `CAR-13.2.1`
-3. ⬜ **Coset leaders of the first-order Reed–Muller code.** `CAR-13.2.2`
+3. ✅ **Coset leaders of the first-order Reed–Muller code.** `CAR-13.2.2` · [Project proof](solutions/ours/CAR-13.2.2/README.md)
 4. ✅ **Counts of balanced quadratic functions and weights in the dual of second-order Reed–Muller.** `CAR-13.2.3` · [Project proof](solutions/ours/CAR-13.2.3/README.md)
 5. ⬜ **Possible weights and weight distribution of third-order Reed–Muller.** `CAR-13.2.4`
 6. ✅ **Classification by divisibility of the Walsh spectrum.** `CAR-13.2.5` · [Project proof](solutions/ours/CAR-13.2.5/README.md)
@@ -72,7 +72,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 35. ⬜ **Existence of nonaffine symmetric 3-resilient functions.** `CAR-13.4.3`
 36. ⬜ **Monotonicity in input dimension of minimum nonzero weight under correlation immunity.** `CAR-13.4.4`
 37. ⬜ **Exact minimum nonzero weight under correlation immunity.** `CAR-13.4.5`
-38. ⬜ **Classification of equality in the Siegenthaler bound.** `CAR-13.4.6`
+38. ✅ **Classification of equality in the Siegenthaler bound.** `CAR-13.4.6` · [Project proof](solutions/ours/CAR-13.4.6/README.md)
 
 ### Algebraic immunity
 
@@ -92,7 +92,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 49. ⬜ **Infinite families combining APN with low nonlinearity.** `CAR-13.6.5`
 50. ⬜ **Extending the specified APN binomials to trinomials or quadrinomials.** `CAR-13.6.6`
 51. ⬜ **Systematic alternatives to switching for secondary APN, AB and 4-uniform constructions.** `CAR-13.6.7`
-52. ⬜ **AB classes derived via CCZ equivalence from Kasami, Welch and Niho functions.** `CAR-13.6.8`
+52. ✅ **AB classes derived via CCZ equivalence from Kasami, Welch and Niho functions.** `CAR-13.6.8` · [Project proof](solutions/ours/CAR-13.6.8/README.md)
 53. ⬜ **AB examples outside the CCZ classes of both power and quadratic functions.** `CAR-13.6.9`
 54. ⬜ **Infinite APN and AB families outside the CCZ classes of both power and quadratic functions.** `CAR-13.6.10`
 55. ✅ **Componentwise APN examples that are neither AB nor power permutations.** `CAR-13.6.11` · [Project proof](solutions/ours/CAR-13.6.11/README.md)
