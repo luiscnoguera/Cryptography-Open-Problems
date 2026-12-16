@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 19](../solutions/partial/ROUND-19.md): exact quadratic additivity of maximal flat dimensions, the bent dimension-eight value, and the sharp period-preserving 64-support case for `CAR-13.3.5`. The remaining 64-support route needs a nonperiodic method; rotate to another family unless such a method is available.
+
 - [Round 18](../solutions/partial/ROUND-18.md): sharp constant-flat guarantees at Walsh support sizes 4 and 16 for `CAR-13.3.5`, and a one- and two-member replacement obstruction for `CAR-13.3.10`. The general questions remain pending.
 
 - [Round 17](../solutions/partial/ROUND-17.md): restricted five-layer changes from parity excluded in dimensions 5–256 for `CAR-13.4.3`; a quantitative cubic rank-drop bound for `CAR-13.3.18`. Both general problems remain open in this catalog. Do not rerun these same restrictions without a new proof idea.
