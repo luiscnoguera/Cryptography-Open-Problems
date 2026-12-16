@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 9 |
+| ✅ Project solutions | 11 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 69 |
+| ⬜ To review or work on | 67 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -56,10 +56,10 @@ The source IDs point to the original numbering. These are short descriptions; re
 22. ⬜ **Degree spectrum of positive partial-spread bent functions.** `CAR-13.3.10`
 23. ⬜ **Weak normality of the specified Kasami bent functions.** `CAR-13.3.11`
 24. ⬜ **Univariate descriptions of Niho bent functions from Subiaco and Adelaide o-polynomials.** `CAR-13.3.12`
-25. ⬜ **Duals of the specified first and third Niho bent constructions.** `CAR-13.3.13`
+25. ✅ **Duals of the specified first and third Niho bent constructions.** `CAR-13.3.13` · [Project proof](solutions/ours/CAR-13.3.13/README.md)
 26. ✅ **Maximum number of affine derivatives of a nonquadratic bent function.** `CAR-13.3.14` · [Project proof](solutions/ours/CAR-13.3.14/README.md)
 27. ⬜ **Codes with Kerdock parameters outside the specified Reed–Muller equivalence class.** `CAR-13.3.15`
-28. ⬜ **General constructions of bent vectorial functions.** `CAR-13.3.16`
+28. ✅ **General constructions of bent vectorial functions.** `CAR-13.3.16` · [Project proof](solutions/ours/CAR-13.3.16/README.md)
 29. ⬜ **Hyper-bent functions outside the specified partial-spread EA class in more than four variables.** `CAR-13.3.17`
 30. ⬜ **Existence above dimension three when all second derivatives in independent directions are balanced.** `CAR-13.3.18`
 31. ⬜ **Nonquadratic bent members of the positive class C.** `CAR-13.3.19`

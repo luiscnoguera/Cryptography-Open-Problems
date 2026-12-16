@@ -13,3 +13,5 @@ Complete written proofs and reconstructions for the exact catalog questions. The
 | [CAR-13.6.21](CAR-13.6.21/README.md) | An infinite family of CWU maps of exact differential uniformity four. | Written proof; exact differential and derivative checks in dimensions 3–8. |
 | [CAR-13.2.6](CAR-13.2.6/README.md) | An NNF test for simultaneous bent switching; six parallel flats yield maximum-degree bent examples. | Written proof; exact Walsh and degree checks in dimensions 6, 8, 10 and 12. |
 | [CAR-13.2.11](CAR-13.2.11/README.md) | A formula for every bit transform, first-bit addition law, affine spectra and degree restrictions for bent inputs. | Written proof; first-bit identity checked on all 65,812 Boolean tables in dimensions 1–4. |
+| [CAR-13.3.13](CAR-13.3.13/README.md) | Explicit bounded-order determinant formulas for the duals of the first and third Niho binomials. | Written proof; root tests agreed with 6,528 exact Walsh signs. |
+| [CAR-13.3.16](CAR-13.3.16/README.md) | A relative-trace replacement construction and a maximum-degree two-output family. | Written proof; exact component spectra and degrees checked at 4, 8 and 12 input bits. |
