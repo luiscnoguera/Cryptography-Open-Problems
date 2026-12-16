@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 25](../solutions/partial/ROUND-25.md): ten problems, with the exact CAR-13.5.6 optimum now proved for every even dimension. The odd-dimensional optimum remains pending; do not rerun the even case.
+
 - [Round 24](../solutions/partial/ROUND-24.md): ten additional questions, including a uniform reduction of the leading hyper-nonlinearity deficit coefficient in `CAR-13.5.3`, a proof excluding nonquadratic crooked functions through dimension six, and a follow-up obstruction for semilinear inverse slices in `CAR-13.6.20`. The general endpoints remain pending.
 
 - [Round 23](../solutions/partial/ROUND-23.md): ten distinct questions attempted. Includes an additional high-strength monotonicity step, a reciprocal-root restriction on norm lifts, and a CAPN complement criterion. Do not retry the recorded blockers without a new idea. No general closure.
