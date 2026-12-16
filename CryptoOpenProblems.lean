@@ -2,3 +2,4 @@ import CryptoOpenProblems.Witnesses
 
 import CryptoOpenProblems.AffineDerivative
 import CryptoOpenProblems.SixUniformWitness
+import CryptoOpenProblems.EightBitExtension

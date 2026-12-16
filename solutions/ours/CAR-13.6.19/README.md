@@ -52,3 +52,5 @@ The general idea of projecting a square APN function is present in [Carlet and A
 ## Lean 4 verification
 
 [The Lean certificate](../../../CryptoOpenProblems/SixUniformWitness.lean) verifies the table range, all 63 nonzero rows (1,008 entries), and that the value 6 is attained. It uses kernel `decide`, not native evaluation. [GitHub Actions run 49700364575](https://github.com/luiscnoguera/Cryptography-Open-Problems/actions/runs/49700364575) compiled the exact module at commit `7d4cbdc105bf80f92cef906c912eb03cc68dc733`; the printed representative row and attainment checks depend only on Lean's standard `propext`, not on `sorryAx`. The separate graph construction above is written and checked by the reference script, not formalized here.
+
+Related: [an explicit 8→8 permutation with the prescribed 6→4 restriction](../../../research/eight-bit-extension/README.md). This is a separate extension, not a second answer to the catalog item.
