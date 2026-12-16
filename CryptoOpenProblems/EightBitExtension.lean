@@ -15,8 +15,12 @@ def value (x : Nat) : Nat := table.getD x 0
 def pairValues (a : Nat) : List Nat :=
   ((List.range 256).filter (fun x => x < (x ^^^ a))).map (fun x => value x ^^^ value (x ^^^ a))
 
+def insert (x : Nat) : List Nat → List Nat
+  | [] => [x]
+  | y :: ys => if x ≤ y then x :: y :: ys else y :: insert x ys
+
 def checkRow (a : Nat) : Bool :=
-  let sorted := (pairValues a).mergeSort
+  let sorted := (pairValues a).foldl (fun seen x => insert x seen) []
   (sorted.zip (sorted.drop 3)).all (fun (x,y) => x != y)
 
 theorem permutation_table :
