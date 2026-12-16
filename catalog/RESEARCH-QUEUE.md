@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 21](../solutions/partial/ROUND-21.md): no EA-inequivalent differential mates in dimension three; no rank-one differential mates for odd-dimensional quadratic APN functions; Frobenius-copy quadrinomials do not give a new class. These are obstructions, not completions of `CAR-13.6.15` or `CAR-13.6.6` in their constructive scope.
+
 - [Round 20](../solutions/partial/ROUND-20.md): exact minimum dimension at all resiliency orders for immunity 2–6; a linear-structure obstruction to optimal immunity in some odd dimensions. Immunity seven remains pending (maximum rank 4,080/4,096 in the tested construction).
 
 - [Round 19](../solutions/partial/ROUND-19.md): exact quadratic additivity of maximal flat dimensions, the bent dimension-eight value, and the sharp period-preserving 64-support case for `CAR-13.3.5`. The remaining 64-support route needs a nonperiodic method; rotate to another family unless such a method is available.
