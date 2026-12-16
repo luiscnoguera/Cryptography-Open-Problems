@@ -1,6 +1,6 @@
 name = "generic_cdh"
 version = "0.1.0"
-defaultTargets = ["GenericCDH", "AdaptiveCDH", "LabelSampling"]
+defaultTargets = ["GenericCDH", "AdaptiveCDH", "LabelSampling", "QueryBudget", "OracleReplay", "FixedStreamBound"]
 
 [[require]]
 name = "mathlib"
@@ -15,3 +15,12 @@ name = "AdaptiveCDH"
 
 [[lean_lib]]
 name = "LabelSampling"
+
+[[lean_lib]]
+name = "QueryBudget"
+
+[[lean_lib]]
+name = "OracleReplay"
+
+[[lean_lib]]
+name = "FixedStreamBound"

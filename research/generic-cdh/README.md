@@ -75,11 +75,32 @@ affine expressions. It proves three additional steps:
 `LabelSampling.lean` proves the local deferred-sampling symmetry: swapping
 two unused labels bijects the sets of encoding permutations for the two
 candidate answers, while preserving all previous assignments. This supplies
-the equal-fiber step in the lazy-sampling argument. The full coupling of the
-two runs, including their marginal distributions, and the query-budget
-translation remain written arguments. The tree theorem does not assume that
-arbitrary real coordinates can be modeled by these equality tests. The general
-finite-field counting lemmas specialize to the prime field.
+the equal-fiber step in the lazy-sampling argument. The general finite-field counting lemmas specialize to the prime field.
+
+`OracleReplay.lean` implements a label-dependent execution. A repeated
+point reuses its earlier label; a new point takes the stream label at the
+current step. Sharing a stream, the two complete labeled histories agree
+unless distinct symbolic triples evaluate to the same point.
+
+`QueryBudget.lean` counts the candidate pairs by injecting i < j into the
+two-element subsets of q+3 positions. `FixedStreamBound.lean` proves the
+resulting success-count bound for every fixed stream, and also after averaging
+over an independent finite seed.
+
+### Connection to a uniformly random group encoding
+
+In the nontrivial case q+3 ≤ p, take stream entries from a uniformly random
+permutation of a label alphabet of size at least p, independent of the secret
+and algorithm tape. On a repeat the stream position is skipped without being
+observed. At a fresh point, the chosen position differs from all previously
+revealed positions. Its value is uniform among unrevealed labels: for a fixed
+secret and tape, each realized history has only constrained the stream values
+at its revealed positions. This is proved by induction on the steps, since
+the next request and whether it repeats are determined by the preceding
+history. The same fresh-label law holds for a uniformly random injective
+group encoding, giving equality of real-history distributions by induction.
+The equal-fiber lemma and fixed-stream bound are formalized; the induction
+equating the two marginal distributions is still a written argument.
 
 With Lean and mathlib pinned to v4.19.0, from this directory run:
 
