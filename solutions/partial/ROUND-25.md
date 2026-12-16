@@ -1,0 +1,34 @@
+# Round 25: Ten problems, including the exact even-dimensional immunity optimum
+
+**Author: Luis Noguera.** I distinguish the part now proved from the open portions. No whole catalog item changes status.
+
+| Item | Outcome |
+|---|---|
+| CAR-13.5.5 | The earlier sharp low-immunity trade-off determines maximum resiliency at optimal immunity through dimension 12; arbitrary dimensions remain open here. |
+| CAR-13.5.6 | [Exact nonlinearity at optimal immunity in every even dimension](CAR-13.5.6/even-dimensions.md), by a spread construction, exponent interpolation and a reconstructed carry proof. The odd-dimensional optimum is not determined. |
+| CAR-13.7.10 | The standard upper bound is sharp throughout the range in which its value is at most six. An additional linear-structure restriction is below, not a sharper bound for arbitrary functions. |
+| CAR-13.6.15 | Rank-two changes cannot give a nontrivial differential mate for an odd-dimensional quadratic APN function. Higher-rank changes are not settled. |
+| CAR-13.6.18 | Polar-radical sizes determine the Walsh spectrum of a quadratic APN map, and satisfy the counting identity below. The unrestricted requested classification is open. |
+| CAR-13.6.20 | A degree obstruction to attaining Nyberg's bound in a saturated derivative, applicable in every output basis. The classification of pairs remains open. |
+| SIM15-03 | The [2026 structured-preimage construction](https://eprint.iacr.asia/2026/2547.pdf) is not an iO construction from standard LWE alone; no removal of the extra condition is established here. |
+| SIM15-04 | [Chen, Hong, Kalai and Xi](https://arxiv.org/abs/2606.21799) attain both budgets when the input length is absorbed by \(S\) and \(T\le S^{O(\log S)}\). Their verifier time is polynomial in \(S\) and \(2^{\sqrt{\log T}}\), so the second parameter is then polynomial in \(S\). [Rothblum's](https://eccc.weizmann.ac.il/report/2026/111/) general-time computational arguments do not give unconditional proof soundness. |
+| SIM15-06 | The [2017 ROMix result](https://opencryptology.org/2016/989.pdf), Theorem 1, proves a stronger cost lower bound for a hash-independent input in its model. The unrestricted amortized formulation needs a precise input and batch model. [Later analysis](https://eprint.iacr.asia/2026/018.pdf) explicitly distinguishes hash-dependent inputs. |
+| SIM15-08 | [Bun and Thaler](https://eccc.weizmann.ac.il/report/2016/140/) separate even NISZK from HVPZK relative to an oracle, so a proof of the requested unrelativized equality cannot relativize. No unrelativized separation or equality is obtained here. |
+
+## Algebraic immunity and linear structures
+
+If a Boolean function \(f\) has a \(d\)-dimensional space of constant-derivative directions, \(d\ge1\), derivative constants give a linear map from that space to \(\mathbb F_2\). Its kernel has dimension at least \(d-1\). Thus after a linear coordinate change \(f\) depends on at most \(n-d+1\) coordinates. Algebraic immunity is unchanged by adjoining unused coordinates: one direction is extension of an annihilator; the other is restriction to a fixing at which a given nonzero annihilator is still nonzero. Therefore \(\mathrm{AI}(f)\le\lceil(n-d+1)/2\rceil\). Optimal immunity permits at most one independent constant-derivative direction for odd \(n\), and at most two for even \(n\). This complements, but does not replace, the arithmetic obstruction in [Round 20](ROUND-20.md).
+
+## Rank-two differential mates
+
+Let \(F\) be quadratic APN in odd dimension \(n\), let \(G\) have the same derivative image sets, and suppose \(G-F\) takes values in an affine space parallel to a linear output subspace \(W\) of dimension \(r\). Remove its affine offset. Use the bijection between nonzero input directions and hyperplane normals \(\lambda_a\) from [Round 21](ROUND-21.md). Fix a nonzero functional \(\ell\in W^*\). Exactly \(2^{n-r}\) different normals restrict to \(\ell\), so the corresponding input directions are \(2^{n-r}\) distinct nonzero periods of \(\ell\circ(G-F)\). They are periods because \(\lambda_a\) is constant on the common derivative image. Their span has dimension at least \(n-r+1\): a subspace of dimension \(n-r\) cannot contain \(2^{n-r}\) nonzero points. Therefore \(\ell\circ(G-F)\) factors through at most \(r-1\) binary coordinates and has degree at most \(r-1\). For \(r\le2\) every component is affine and the maps are EA-equivalent. The higher-rank case remains unresolved.
+
+## Walsh count and Nyberg's bound
+
+For a quadratic APN map \(F\), let \(N_j\) count nonzero output masks whose component polar form has radical dimension \(j\). Each nonzero input direction is in exactly one such radical by uniqueness of the normal to the derivative hyperplane. Hence \(\sum_jN_j(2^j-1)=2^n-1\), with \(j\equiv n\bmod2\) by alternation. A component with radical dimension \(j\) has \(2^{n-j}\) nonzero Walsh coefficients of magnitude \(2^{(n+j)/2}\): sum over the radical and then use the nonsingular quadratic quotient. In odd dimension each \(j\ge1\), so all masks have \(j=1\). In even dimension when only \(j=0,2\) are present, \(N_2=(2^n-1)/3\). These standard cases do not classify arbitrary APN functions.
+
+For a general \(F:\mathbb F_2^n\to\mathbb F_2^m\), fix a nonzero direction \(a\). The derivative descends to the \((n-1)\)-dimensional quotient by \(\langle a\rangle\). If the sum of the Boolean degrees of its coordinate functions in some output basis is less than \(n-1\) (taking constants to have degree zero for this test), each fiber indicator is a product of \(m\) affine shifts of those functions and also has degree less than \(n-1\). It has even weight since summing a squarefree monomial of smaller degree over the cube is zero modulo two. Each original derivative fiber then has size divisible by four. Therefore a derivative attaining a fiber of size \(2^{n-m}+2\) with \(n-m\ge2\) must have degree sum at least \(n-1\) in every output basis. In particular, if \(F\) has \(r\) independent output components of degree at most two and total degree at most \(d\ge2\), equality in Nyberg's bound is possible only if \(r+(m-r)(d-1)\ge n-1\). This is a necessary condition, not a classification.
+
+## Why the cost model matters for SIM15-06
+
+For a single specified evaluation measured in rounds, with memory \(M_t\) used in round \(t\), \(\sum_t M_t\le T\max_t M_t\). Theorem 1 of Alwen, Chen, Pietrzak, Reyzin and Tessaro therefore implies both a cumulative-memory lower bound and a peak-space-times-time lower bound for a fixed input independent of the random oracle, with the width condition on \(w\) given in their paper. It does not follow merely by dividing this single-job theorem that an arbitrary shared-memory batch costs \(B\) times as much, and the organizer's one-line question does not specify how inputs are selected. This is a scope clarification, not an operational vulnerability claim or an instruction for exploiting a system.
