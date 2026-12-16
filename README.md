@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 11 |
+| ✅ Project solutions | 14 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 67 |
+| ⬜ To review or work on | 64 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -50,7 +50,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 16. ⬜ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4`
 17. ⬜ **Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant.** `CAR-13.3.5`
 18. ⬜ **Classification of self-dual bent functions.** `CAR-13.3.6`
-19. ⬜ **Algebraic normal forms or trace descriptions of partial-spread bent functions.** `CAR-13.3.7`
+19. ✅ **Algebraic normal forms or trace descriptions of partial-spread bent functions.** `CAR-13.3.7` · [Project proof](solutions/ours/CAR-13.3.7/README.md)
 20. ⬜ **Constructive description of the partial-spread class.** `CAR-13.3.8`
 21. ⬜ **Size of the partial-spread class and prevalence of its full-spread subclass.** `CAR-13.3.9`
 22. ⬜ **Degree spectrum of positive partial-spread bent functions.** `CAR-13.3.10`
@@ -67,8 +67,8 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 ### Correlation immunity and resiliency
 
-33. ⬜ **Lower bound on the number of resilient functions.** `CAR-13.4.1`
-34. ⬜ **Upper bound on the number of resilient functions.** `CAR-13.4.2`
+33. ✅ **Lower bound on the number of resilient functions.** `CAR-13.4.1` · [Project proof](solutions/ours/CAR-13.4.1/README.md)
+34. ✅ **Upper bound on the number of resilient functions.** `CAR-13.4.2` · [Project proof](solutions/ours/CAR-13.4.2/README.md)
 35. ⬜ **Existence of nonaffine symmetric 3-resilient functions.** `CAR-13.4.3`
 36. ⬜ **Monotonicity in input dimension of minimum nonzero weight under correlation immunity.** `CAR-13.4.4`
 37. ⬜ **Exact minimum nonzero weight under correlation immunity.** `CAR-13.4.5`

@@ -15,3 +15,6 @@ Complete written proofs and reconstructions for the exact catalog questions. The
 | [CAR-13.2.11](CAR-13.2.11/README.md) | A formula for every bit transform, first-bit addition law, affine spectra and degree restrictions for bent inputs. | Written proof; first-bit identity checked on all 65,812 Boolean tables in dimensions 1–4. |
 | [CAR-13.3.13](CAR-13.3.13/README.md) | Explicit bounded-order determinant formulas for the duals of the first and third Niho binomials. | Written proof; root tests agreed with 6,528 exact Walsh signs. |
 | [CAR-13.3.16](CAR-13.3.16/README.md) | A relative-trace replacement construction and a maximum-degree two-output family. | Written proof; exact component spectra and degrees checked at 4, 8 and 12 input bits. |
+| [CAR-13.4.1](CAR-13.4.1/README.md) | A finite lower bound for resilient function counts by matching the next Walsh layer across two halves. | Written proof; compared with exact counts in dimensions 1–4. |
+| [CAR-13.4.2](CAR-13.4.2/README.md) | A finite upper bound for the same counts from disjoint Walsh information sets. | Written proof; compared with exact counts in dimensions 1–4. |
+| [CAR-13.3.7](CAR-13.3.7/README.md) | Exact reduced polynomial and trace representations for all binary partial-spread bent functions. | Written proof; 6,048 exact indicator evaluations over three fields. |
