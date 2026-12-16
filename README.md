@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 32 |
+| ✅ Project solutions | 36 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 46 |
+| ⬜ To review or work on | 42 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -71,7 +71,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 34. ✅ **Upper bound on the number of resilient functions.** `CAR-13.4.2` · [Project proof](solutions/ours/CAR-13.4.2/README.md)
 35. ⬜ **Existence of nonaffine symmetric 3-resilient functions.** `CAR-13.4.3`
 36. ⬜ **Monotonicity in input dimension of minimum nonzero weight under correlation immunity.** `CAR-13.4.4`
-37. ⬜ **Exact minimum nonzero weight under correlation immunity.** `CAR-13.4.5`
+37. ✅ **Exact minimum nonzero weight under correlation immunity.** `CAR-13.4.5` · [Project proof](solutions/ours/CAR-13.4.5/README.md)
 38. ✅ **Classification of equality in the Siegenthaler bound.** `CAR-13.4.6` · [Project proof](solutions/ours/CAR-13.4.6/README.md)
 
 ### Algebraic immunity
@@ -106,20 +106,20 @@ The source IDs point to the original numbering. These are short descriptions; re
 63. 🔁 **Existence of differentially 6-uniform functions in the specified dimensions.** `CAR-13.6.19` · [Quadratic case](solutions/partial/Quadratic-differential-uniformity.md)
 64. 🔁 **Dimension pairs attaining Nyberg's bound.** `CAR-13.6.20` · [Quadratic case](solutions/partial/Quadratic-differential-uniformity.md)
 65. ✅ **Infinite families of componentwise Walsh-uniform 4-uniform functions.** `CAR-13.6.21` · [Project proof](solutions/ours/CAR-13.6.21/README.md)
-66. ⬜ **Classify APN maps given by pairs of equal-degree bivariate homogeneous polynomials.** `CAR-13.6.22`
+66. ✅ **Classify APN maps given by pairs of equal-degree bivariate homogeneous polynomials.** `CAR-13.6.22` · [Project proof](solutions/ours/CAR-13.6.22/README.md)
 
 ### Masked implementations, weight slices and additive combinatorics
 
 67. ⬜ **Classify functions admitting uniform higher-order threshold implementations.** `CAR-13.7.1`
 68. ⬜ **Uniform order n−1 threshold implementation of finite-field inversion.** `CAR-13.7.2`
-69. ⬜ **Uniform threshold implementations of the specified order for AB functions.** `CAR-13.7.3`
+69. ✅ **Uniform threshold implementations of the specified order for AB functions.** `CAR-13.7.3` · [Project proof](solutions/ours/CAR-13.7.3/README.md)
 70. ✅ **General primary constructions of uniform threshold implementations.** `CAR-13.7.4` · [Project proof](solutions/ours/CAR-13.7.4/README.md)
 71. ✅ **Broader secondary constructions of uniform threshold implementations.** `CAR-13.7.5` · [Project proof](solutions/ours/CAR-13.7.5/README.md)
 72. ⬜ **Nonquadratic bent functions affine on every intermediate Hamming slice.** `CAR-13.7.6`
 73. ✅ **Exact exponent and asymptotic comparison for the weight-restricted immunity bound.** `CAR-13.7.7` · [Project proof](solutions/ours/CAR-13.7.7/README.md)
 74. ⬜ **Minimum input dimension at specified immunity and resiliency.** `CAR-13.7.9`
 75. ⬜ **Improve the algebraic immunity upper bound for resilient functions.** `CAR-13.7.10`
-76. ⬜ **A Hamming-distance version of inverse Gowers theory in characteristic two.** `CAR-13.7.11`
+76. ✅ **A Hamming-distance version of inverse Gowers theory in characteristic two.** `CAR-13.7.11` · [Project proof](solutions/ours/CAR-13.7.11/README.md)
 
 ### Public-key foundations, lattices and zero knowledge
 
