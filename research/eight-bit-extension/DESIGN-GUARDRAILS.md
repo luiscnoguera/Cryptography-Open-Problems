@@ -33,3 +33,23 @@ The change of variables \(y=Ax+a\) is bijective, and the output translation canc
 \mathrm{DDT}_{Q}((a,0),(b,0))=2^k\,\mathrm{DDT}_{H}(a,b).
 \]
 Indeed the second difference is always zero, and all \(2^k\) values of \(t\) are allowed. The actual extension in this repository avoids independent padding by choosing a jointly constrained permutation. It does not prove a general scaling rule.
+
+## Release decision: when to reject a build
+
+1. **An experimental table is wired into a release or an AES code path.** Block the release and restore the vetted, standard implementation. An independently confirmed substitution means the path is not implementing AES as specified. You do not need a demonstrated attack to reject that build. In this repository, keep both research tables confined to experiments.
+2. **The suspected substitution is in a deployed build.** First establish the component, exact version, and whether the altered path is actually used on protected data. Preserve build and dependency evidence, contain the affected deployment, and let the incident-response team decide whether remediation also requires key rotation or re-encryption. A source listing, a vendor's generic algorithm name, or a component benchmark is not enough to establish exposure. Nothing in this repository establishes a substitution in a deployed product.
+3. **The concern is a deliberately altered build.** Verify signatures and build provenance against the expected source revision, builder, dependencies, and released artifact. Where available, use independently reviewed source and reproducible builds or independently verified build attestations. Run conformance tests on the shipping artifact and on its supported paths. Signatures establish origin and integrity relative to the signing trust chain, and tests establish agreement on the checked cases; neither establishes by itself that the release is secure. See [CISA's software supply-chain guidance for suppliers](https://www.cisa.gov/sites/default/files/2024-08/SECURING_THE_SOFTWARE_SUPPLY_CHAIN_SUPPLIERS_508.pdf) and [NIST's validation notes](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/cavp-testing-block-cipher-modes).
+
+### Reproducible comparison, not a cryptanalytic finding
+
+[The comparison script](compare-public-tables.js) reconstructs the public AES substitution from FIPS 197 and reads only the published research table. It does not run a cipher, query a service, or work with any key.
+
+| Check on public byte mappings | AES SubBytes | Research permutation \(P\) |
+|---|---:|---:|
+| Maximum differential count among 65,280 entries at nonzero input differences | 4 | 6 |
+| Entries attaining count 4 | 255 | 4,980 |
+| Entries attaining count 6 | 0 | 772 |
+| Maximum agreement of a nonzero Boolean output component with an affine function over all 256 inputs | 144/256 | 158/256 |
+| Vectorial nonlinearity | 112 | 98 |
+
+These agreement counts follow from \((256+\max |W|)/2\): the respective maximum absolute Walsh coefficients are 32 and 60. The two tables agree at just one of the 256 byte inputs. These are independently checkable differences in both **conformance** and **component metrics**. They are reasons to reject our table as a substitute for AES, but they do not show key recovery, message recovery, or tampering in any vendor's implementation. There is no basis here to recommend withdrawing standard AES.
