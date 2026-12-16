@@ -47,6 +47,18 @@ Multiplying the interval by a nonzero scalar rescales each row and column of the
 
 [Exact checks](round-29/check-degree-distance.js) construct the repairs in 13 field presentations between dimensions 3 and 17 and recompute the resulting algebraic degree by a Möbius transform. The equalities themselves follow from the written proof, not the finite checks.
 
+### Counting every closest repair for the second drop
+
+Put \(s=2\lceil n/2\rceil=2m\). The number of nearest words in \(\mathrm{RM}(n-3,n)\) is exactly
+\[
+\boxed{\frac{2^{2m-1+(m-1)^2}}{(2m)!}\prod_{i=1}^{m-1}(2^{2i}-1).}
+\]
+For even \(n\), order the \(s=n\) changed points as the columns of \(X\). The moment condition is \(XX^{\mathsf T}=M\), so \(X\) is invertible. Fix one solution \(X_0\) from the construction; every other solution is \(X_0Q\) with \(QQ^{\mathsf T}=I_s\). Conversely all these matrices give valid repairs.
+
+For odd \(n\), put the vectors \((1,x)\) of the \(s=n+1\) changed points into the columns of \(X\) instead. The new Gram equation is \(XX^{\mathsf T}=\sum_{x\in S}(1,x)(1,x)^{\mathsf T}\). The attaining repair from the previous section is zero together with an ordinary basis, hence its matrix \(X_0\) is invertible, and all other solutions are again \(X_0Q\). Conversely \(Q\) fixes the all-ones vector, since for the standard binary dot product \(v^{\mathsf T}v=\mathbf{1}^{\mathsf T}v\); hence \(X_0Q\) has top row all one and describes a valid ordered set of distinct points. In both parities, passing from ordered columns to a set divides the count by \(s!\).
+
+To count \(O(2m,2)\), choose the first norm-one vector in \(2^{2m-1}\) ways. Its orthogonal complement is nonalternating: the characteristic vector of the standard form is the all-ones vector of norm zero, so it cannot be that chosen vector. The complement has odd dimension \(2m-1\). Its orthogonal group fixes its norm-one characteristic vector, with orthogonal complement an alternating nondegenerate space of dimension \(2m-2\). Hence its order is \(|\mathrm{Sp}(2m-2,2)|=2^{(m-1)^2}\prod_{i=1}^{m-1}(2^{2i}-1)\), by counting symplectic bases. This proves the formula. Direct enumeration of the corresponding Reed–Muller codes for \(n=3,4,5\) gave \(2,2,32\) closest words, respectively, in agreement. The count does not impose balancedness, resilience, or immunity.
+
 ## 3. A closest repair that also retains optimal immunity
 
 In dimension 13, use \(X^{13}+X^4+X^3+X+1\) and the same encoding as [Round 28](ROUND-28.md). An exact minimum-cost repair of size 14 is
@@ -54,6 +66,12 @@ In dimension 13, use \(X^{13}+X^4+X^3+X+1\) and the same encoding as [Round 28](
 \{3872,1909,7631,1795,4226,7971,7037,4284,3065,5987,5721,11,7217,4902\}.
 \]
 This repair is balanced, has degree 10, and has optimal algebraic immunity 7: I computed both binary degree-six evaluation ranks directly, obtaining \(4096,4096\). The target degree is necessary for 2-resiliency, not sufficient. In fact the Walsh analysis below checks whether these necessary conditions leave room for 2-resiliency at this distance from the original seed.
+
+In dimension 15 a minimum repair of size 16 is
+\[
+\{30293,22768,31916,16643,24147,9752,11765,23719,12415,7777,10488,13659,7178,32357,19393,32512\}.
+\]
+The repaired function is balanced, has degree 12, and has optimal immunity 8. The [finite-field verifier](round-29/check-optimal-immunity-repairs.js) checks both the 13- and 15-variable examples by batch row replacement. Specifically, express the new evaluation rows as combinations of the original Vandermonde rows as in Round 28. Replacing \(j\) rows preserves rank iff the \(j\times j\) minor of these row coefficients in the removed positions is nonsingular. This reduces the immunity verification to binary matrices of sizes 7 and 8 once the coefficients have been recovered.
 
 ## 4. Why those distances still do not reach 2-resiliency
 
