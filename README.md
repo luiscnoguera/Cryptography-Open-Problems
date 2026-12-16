@@ -7,9 +7,9 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 26 |
+| ✅ Project solutions | 32 |
 | 🔁 Partial or model-specific | 3 |
-| ⬜ To review or work on | 52 |
+| ⬜ To review or work on | 46 |
 <!-- /catalog-counts -->
 
 **✅ Done** (source or project proof identified) · **⬜ Pending** (not necessarily still open) · **🔁 Partial** (scope or assumptions remain to be checked).
@@ -26,7 +26,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 ### Cryptographic functions
 
-1. ⬜ **Period formulas for nonlinear feedback shift registers.** `CAR-13.1.2`
+1. ✅ **Period formulas for nonlinear feedback shift registers.** `CAR-13.1.2` · [Project proof](solutions/ours/CAR-13.1.2/README.md)
 
 ### Boolean and vectorial functions, Reed–Muller codes
 
@@ -44,7 +44,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 
 ### Bent and plateaued functions
 
-13. ⬜ **Classify cubic bent functions and extend the classification to plateaued functions.** `CAR-13.3.1`
+13. ✅ **Classify cubic bent functions and extend the classification to plateaued functions.** `CAR-13.3.1` · [Project proof](solutions/ours/CAR-13.3.1/README.md)
 14. ✅ **Lower bounds on counts of bent and plateaued functions.** `CAR-13.3.2` · [Project proof](solutions/ours/CAR-13.3.2/README.md)
 15. ✅ **Can every Boolean function of degree at most half the even input dimension be expressed as a sum of two bent functions?.** `CAR-13.3.3` · [Public preprint answer](https://arxiv.org/abs/2610.32239v1)
 16. ✅ **Upper bounds on counts of bent and plateaued functions.** `CAR-13.3.4` · [Project proof](solutions/ours/CAR-13.3.4/README.md)
@@ -55,7 +55,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 21. ⬜ **Size of the partial-spread class and prevalence of its full-spread subclass.** `CAR-13.3.9`
 22. ⬜ **Degree spectrum of positive partial-spread bent functions.** `CAR-13.3.10`
 23. ⬜ **Weak normality of the specified Kasami bent functions.** `CAR-13.3.11`
-24. ⬜ **Univariate descriptions of Niho bent functions from Subiaco and Adelaide o-polynomials.** `CAR-13.3.12`
+24. ✅ **Univariate descriptions of Niho bent functions from Subiaco and Adelaide o-polynomials.** `CAR-13.3.12` · [Project proof](solutions/ours/CAR-13.3.12/README.md)
 25. ✅ **Duals of the specified first and third Niho bent constructions.** `CAR-13.3.13` · [Project proof](solutions/ours/CAR-13.3.13/README.md)
 26. ✅ **Maximum number of affine derivatives of a nonquadratic bent function.** `CAR-13.3.14` · [Project proof](solutions/ours/CAR-13.3.14/README.md)
 27. ⬜ **Codes with Kerdock parameters outside the specified Reed–Muller equivalence class.** `CAR-13.3.15`
@@ -98,7 +98,7 @@ The source IDs point to the original numbering. These are short descriptions; re
 55. ✅ **Componentwise APN examples that are neither AB nor power permutations.** `CAR-13.6.11` · [Project proof](solutions/ours/CAR-13.6.11/README.md)
 56. ⬜ **Odd-dimensional APN functions that are not componentwise APN.** `CAR-13.6.12`
 57. ⬜ **Invariance of componentwise APN under inversion and CCZ equivalence.** `CAR-13.6.13`
-58. ⬜ **Componentwise Walsh uniformity of Kasami APN functions.** `CAR-13.6.14`
+58. ✅ **Componentwise Walsh uniformity of Kasami APN functions.** `CAR-13.6.14` · [Project proof](solutions/ours/CAR-13.6.14/README.md)
 59. ⬜ **Constructing EA-inequivalent APN functions with the same gamma function.** `CAR-13.6.15`
 60. ⬜ **APN permutations in even dimension at least eight.** `CAR-13.6.16`
 61. ⬜ **Constructions connecting APN or AB functions with perfect nonlinear functions.** `CAR-13.6.17`
@@ -113,8 +113,8 @@ The source IDs point to the original numbering. These are short descriptions; re
 67. ⬜ **Classify functions admitting uniform higher-order threshold implementations.** `CAR-13.7.1`
 68. ⬜ **Uniform order n−1 threshold implementation of finite-field inversion.** `CAR-13.7.2`
 69. ⬜ **Uniform threshold implementations of the specified order for AB functions.** `CAR-13.7.3`
-70. ⬜ **General primary constructions of uniform threshold implementations.** `CAR-13.7.4`
-71. ⬜ **Broader secondary constructions of uniform threshold implementations.** `CAR-13.7.5`
+70. ✅ **General primary constructions of uniform threshold implementations.** `CAR-13.7.4` · [Project proof](solutions/ours/CAR-13.7.4/README.md)
+71. ✅ **Broader secondary constructions of uniform threshold implementations.** `CAR-13.7.5` · [Project proof](solutions/ours/CAR-13.7.5/README.md)
 72. ⬜ **Nonquadratic bent functions affine on every intermediate Hamming slice.** `CAR-13.7.6`
 73. ✅ **Exact exponent and asymptotic comparison for the weight-restricted immunity bound.** `CAR-13.7.7` · [Project proof](solutions/ours/CAR-13.7.7/README.md)
 74. ⬜ **Minimum input dimension at specified immunity and resiliency.** `CAR-13.7.9`
