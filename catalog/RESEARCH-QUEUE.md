@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 29](../solutions/partial/ROUND-29.md): exact distance and number of nearest repairs from half-power intervals to degree at most \(n-3\); certified balanced optimal-immunity repairs in dimensions 13 and 15; exact Walsh lower bounds rule out 2-resiliency at those minimum repair distances. The unrestricted trade-off is not changed.
+
 - [Round 28](../solutions/partial/ROUND-28.md): explicit one-swap certificates attain the minimum dimensions 13 and 15 for resiliency one and immunities seven and eight (`CAR-13.7.9`). Full share-permutation symmetry is impossible for the nonlinear inversion lift (`CAR-13.7.2`), but the general eight-share case is not decided.
 
 - [Round 27](../solutions/partial/ROUND-27.md): twelve distinct items attempted. Exact certificates exclude second-order bent functions in dimension seven and show every APN map in dimension five is CAPN. Written bounds also exclude all quadratic bases from nonquadratic norm-lift searches, and give necessary conditions on symmetric resilient functions. No unrestricted catalog closure.
