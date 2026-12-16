@@ -3,8 +3,7 @@
 This research note refines the [orbit-tensor bound](TENSOR-BIT-TREE.md).
 For exactly the same allowed probes, the depth is at most
 ceil(log2 N)+2. The information-theoretic lower bound is ceil(log2 N).
-This is a written proof with a short finite integer check; no Lean or
-novelty claim is made.
+The written proof and Lean certification scope are below. No novelty claim is made.
 
 The related literature on [generalized binary search](https://arxiv.org/abs/0910.4397)
 studies the same broad split-selection question. We did not identify there
@@ -75,3 +74,29 @@ for n in range(3, 512, 2):
 The conclusion concerns the number of observations in an existential
 decision tree. It neither gives an efficient selection or decoding
 algorithm nor compares the computational cost with that of ECDLP.
+
+## Lean 4 verification
+
+The final theorem [`affine_prime_depth_plus_two_of_count`](AffineOrbit.lean)
+takes a binary predicate on `ZMod N` with imbalance one and proves the
+existence of an identifying adaptive bit tree of depth `Nat.clog 2 N + 2`.
+The formalization proves the actual affine reindexings, the orbit correlation
+tensor, the contraction and exact four-candidate split, and the depth
+recurrence for all sizes. The hypothesis that the coordinate threshold
+on an elliptic-curve subgroup gives a balanced predicate on the scalar
+labels is justified in the [written geometric argument](TENSOR-BIT-TREE.md);
+the curve-specific coordinate geometry is not formalized here.
+
+The Lean package is separate from the root catalog:
+
+```sh
+cd research/ecdlp-coordinate-bounds
+lake exe cache get
+lake build
+```
+
+The build uses Lean and mathlib v4.19.0. The finite size check for N < 512
+uses `native_decide` (and thus Lean's native evaluation trust); the symbolic
+proof of the bound for N ≥ 512 does not use that check. There is no `sorry`
+and no project axiom. No bound on computational time or space for finding
+or evaluating the existential tree is claimed.

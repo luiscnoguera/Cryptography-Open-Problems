@@ -20,6 +20,16 @@ The starting corpus is [Claude Carlet's Chapter 13](https://doi.org/10.1017/9781
 
 The [research queue](catalog/RESEARCH-QUEUE.md) starts with short, checkable attempts and works up to broader questions. If two distinct approaches hit the same obstacle, I record it and move on.
 
+## Tensor query bound for prime-order subgroups
+
+For a prime-order elliptic-curve subgroup of size N, an adaptive tree using
+affine coordinate-bit tests can distinguish every scalar in at most
+**⌈log₂ N⌉ + 2 queries**. See the [proof and Lean scope](research/ecdlp-coordinate-bounds/TENSOR-BIT-TREE-PLUS-2.md)
+and the [Lean theorem](research/ecdlp-coordinate-bounds/AffineOrbit.lean).
+Lean checks the balanced affine-query model over the prime field; the
+identification with the elliptic-curve threshold is explained in the written
+proof. This is a query bound, not an efficient decoder or a new catalog closure.
+
 ## Problem catalog
 
 The source IDs point to the original numbering. These are short descriptions; read the source before using an entry as a formal statement.
