@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 17](../solutions/partial/ROUND-17.md): restricted five-layer changes from parity excluded in dimensions 5–256 for `CAR-13.4.3`; a quantitative cubic rank-drop bound for `CAR-13.3.18`. Both general problems remain open in this catalog. Do not rerun these same restrictions without a new proof idea.
+
 - [Round 16](../solutions/partial/ROUND-16.md): the existence question `CAR-13.6.19` is answered by a (6,4) witness. The arbitrary-pair classification `CAR-13.6.20` remains in the queue.
 
 - [Round 15](../solutions/partial/ROUND-15.md): ten candidates tested, one complete answer and nine restricted results. In particular, skip inverse-function projections for `CAR-13.6.19`, and do not retry single-coset switching for `CAR-13.3.15`.
