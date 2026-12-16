@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 23](../solutions/partial/ROUND-23.md): ten distinct questions attempted. Includes an additional high-strength monotonicity step, a reciprocal-root restriction on norm lifts, and a CAPN complement criterion. Do not retry the recorded blockers without a new idea. No general closure.
+
 - [Round 22](../solutions/partial/ROUND-22.md): replacing one or two complete orthogonal blocks in a Kerdock presentation cannot produce a new code. `CAR-13.3.15` remains pending; do not retry those replacement sizes.
 
 - [Round 21](../solutions/partial/ROUND-21.md): no EA-inequivalent differential mates in dimension three; no rank-one differential mates for odd-dimensional quadratic APN functions; Frobenius-copy quadrinomials do not give a new class. These are obstructions, not completions of `CAR-13.6.15` or `CAR-13.6.6` in their constructive scope.
