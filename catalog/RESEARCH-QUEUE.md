@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 33](../solutions/partial/ROUND-33.md): the 13-variable witness with immunity seven and resiliency five completes the exact minimum dimension for immunity seven at every resiliency order. New one-swap witnesses also determine the minimum at resiliency one and immunities nine and ten. No unrestricted catalog closure.
+
 - [Round 32](../solutions/partial/ROUND-32.md): complete dimension-12 classification for CAR-13.3.17 by a cyclic divisibility and period certificate. Dimension 8 independently replayed. The general existence question remains unclosed.
 
 - [CAR-13.3.19](../solutions/ours/CAR-13.3.19/README.md) is answered affirmatively: a signed reciprocal certificate gives a degree-six bent norm lift on 12 inputs, and the same certificate extends to all multiples of 12.

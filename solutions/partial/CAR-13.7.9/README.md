@@ -2,6 +2,8 @@
 
 **Author: Luis Noguera.**
 
+[Round 33](../ROUND-33.md) gives the explicit exact formula \(n_0(k,7)=\max(13,k+8)\) for all \(k\ge0\), as well as \(n_0(1,9)=17\) and \(n_0(1,10)=19\). The general two-parameter question remains partial.
+
 Let $e,k$ be positive integers. Write $R(n,e,k)$ for the explicit low-frequency coefficient sum in the [shared proof](../ImmunityWalshProfiles.md); define it to be zero if $k\ge n$ since a sign vector cannot have all Walsh coefficients zero. Put $H=2e-1+k$. Then the answer is
 \[
  \boxed{\displaystyle
