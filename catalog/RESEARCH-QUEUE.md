@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 51](../solutions/partial/ROUND-51.md): exact rank-one switch kernel of dimension 30 for the 15-variable Dobbertin permutation and inverse, via Frobenius CRT reduction to five matrices. No non-CAPN witness; rotate away from these seeds. No numbered closure.
+
 - [Round 50](../solutions/partial/ROUND-50.md): exact all-truth-table rank-one inverse switching kernels in dimensions 5, 7, 9 and 11; every surviving switch is EA-equivalent to the inverse. The rank lower bounds were executed locally. CAPN questions remain open; rotate away from these inverse kernels.
 
 - [Round 49](../solutions/partial/ROUND-49.md): all-dimension exclusion of nonaffine symmetric 3-resilient tables of degree at most 15 (finite integer check plus rigorous Fourier tail); exact rank obstructions to low-rank graph complements of the 15-variable Dobbertin permutation and inverse; two stronger ortho-derivative invariants fail to separate the sparse four-term candidates. Rotate; no numbered closure.
