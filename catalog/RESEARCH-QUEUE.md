@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 47](../solutions/partial/ROUND-47.md): puncture rigidity for any two coordinates of a self-complementary Kerdock-parameter code in even dimension at least six, and for any affinely independent set of fewer than half the input dimension in a Reed–Muller-coset code. Reconstructs the missing Hamming cube via restricted Hadamard spectral gaps. No unrestricted closure of CAR-13.3.15.
+
 - [Round 46](../solutions/partial/ROUND-46.md): every self-complementary code with Kerdock parameters in even dimension at least four is uniquely determined by any single-coordinate puncture, up to the sign of the missing coordinate. The min-distance switching graph is connected. Arbitrary multi-coordinate changes remain open; no closure of CAR-13.3.15.
 
 - [Round 45](../solutions/partial/ROUND-45.md): elementary six-variable scalar fourth-moment bounds and a necessary condition for a square map of nonlinearity at least 25: the even-weight mask hyperplane must have nonzero first support-moment rank. The rank-positive case remains; no catalog closure.
