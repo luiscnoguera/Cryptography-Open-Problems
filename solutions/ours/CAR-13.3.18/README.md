@@ -95,3 +95,7 @@ In dimension three the indicator of one point, for instance \(x_1x_2x_3\), works
 I credit Claude Carlet and Serge Feukoua, [Three basic questions on Boolean functions](https://doi.org/10.3934/amc.2017061), for the prior second-order bent problem, derivative restrictions, and spectral antecedents. The quotient-bent reduction and Walsh-square restrictions also appear in the project's [previous partial work](../../partial/CAR-13.3.18/README.md). The proof here adds the mixed-product modulo-four character normalization and the top integer-coefficient valuation contradiction. This is a complete written proof, not a priority claim.
 
 The companion [exact checker](check.py) exhausts all 256 three-variable Boolean tables, confirms the 128 satisfying tables, and checks the normalization and coefficient identities on them. That finite check illustrates the boundary; the nonexistence in arbitrary dimension follows from the written argument, not enumeration. No Lean certificate for this theorem is claimed.
+
+## Further consequences
+
+[Higher-order rigidity, exact Gowers endpoints, and quantum phase-state bounds](EXTENSIONS.md). These are supplementary results and do not increment the numbered catalog.
