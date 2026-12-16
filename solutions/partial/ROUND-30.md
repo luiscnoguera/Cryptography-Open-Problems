@@ -55,9 +55,9 @@ There is also a direct puncturing repair under a testable condition. Slice a sim
 
 ## CAR-13.6.1: A candidate in dimension six cannot be a small edit of a quadratic
 
-Let \(f\) be six-variable Boolean and balanced, and suppose \(\max|W_f|\le12\) (the Walsh condition on every nonzero component of a six-bit permutation beating nonlinearity 24, since balanced Walsh coefficients are divisible by four). If \(Q\) is quadratic of polar rank four, then \(d_H(f,Q)\ge16\). Here is the local quotient proof.
+Let \(f\) be six-variable Boolean and balanced, and suppose \(\max|W_f|\le12\) (the Walsh condition on every nonzero component of a six-bit permutation beating nonlinearity 24, since balanced Walsh coefficients are divisible by four). If \(Q\) is an **unbalanced** quadratic of polar rank four, then \(d_H(f,Q)\ge16\).
 
-An affine input change and, if necessary, a common output complement let us write \(Q(x,z)=q(x)+\ell(z)\) with a four-variable bent quadratic \(q\), \(W_Q(0)\) of magnitude 16 or zero. For a nonzero linear part on the radical, the Walsh support lies over its single radical mask. The **balanced conclusion below** uses the case \(\ell=0\), that is, an **unbalanced** rank-four quadratic with \(W_Q(0)=16\) after common complementation. In this case put \(k_x=\#\{z:f(x,z)\ne q(x)\}\), \(K=\sum k_x\), and write \(s_u=W_q(u)/4=\pm1\). Then
+An affine input change and, if necessary, a common output complement let us write \(Q(x,z)=q(x)\) with a four-variable bent quadratic \(q\) and \(W_Q(0)=16\). An unbalanced quadratic is constant along its polar radical; otherwise a radical translation would negate its sign and force balancedness. Now put \(k_x=\#\{z:f(x,z)\ne q(x)\}\), \(K=\sum k_x\), and write \(s_u=W_q(u)/4=\pm1\). Then
 \[
 r_u=s_u\sum_x k_x(-1)^{q(x)+u\cdot x}\ge2,\quad
 r_u\equiv K\pmod2,\quad \sum_u r_u=4K,\quad r_0=8.
