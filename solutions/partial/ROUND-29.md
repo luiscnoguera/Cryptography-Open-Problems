@@ -55,6 +55,12 @@ In dimension 13, use \(X^{13}+X^4+X^3+X+1\) and the same encoding as [Round 28](
 \]
 This repair is balanced, has degree 10, and has optimal algebraic immunity 7: I computed both binary degree-six evaluation ranks directly, obtaining \(4096,4096\). The target degree is necessary for 2-resiliency, not sufficient. In fact the Walsh analysis below checks whether these necessary conditions leave room for 2-resiliency at this distance from the original seed.
 
+## 4. Why those distances still do not reach 2-resiliency
+
+If a table \(g\) is at Hamming distance at most \(H\) from \(f\), then \(|W_f(u)-W_g(u)|\le2H\) for every mask \(u\). If some invertible affine change of input coordinates makes \(g\) 2-resilient, there is a basis \(b_1,\ldots,b_n\) in the original coordinates such that \(W_g(b_i)=W_g(b_i+b_j)=0\) for \(i\ne j\); translations of the input change only signs. So form a graph on nonzero masks \(u\) with \(|W_f(u)|\le2H\), joining \(u\) and \(v\) when \(|W_f(u+v)|\le2H\). An independent-in-the-linear-algebra-sense clique of \(n\) vertices is necessary.
+
+[The exact verifier](round-29/check-resilience-distance.js) excludes such a clique for the specific 13-variable field seed with \(H=14\) and the 15-variable field seed with \(H=32\). It computes Walsh coefficients as integers. At each branch, a greedy proper colouring gives an upper bound on the size of a clique in the current induced graph; it tries every remaining eligible next vertex, retaining only linearly independent extensions. The search limits were not reached (85,587 and 2,986 calls respectively). Since both the seed and any resilient target are balanced, their distance is even. Thus reaching 2-resiliency even after a change of input coordinates requires **at least 16 changes at 13 variables and at least 34 at 15 variables for these particular seeds**. These bounds do not exclude 2-resilient functions of optimal immunity in these dimensions if constructed farther away or from another seed.
+
 ## Attribution
 
 I credit Carlet and Feng for the half-interval construction, Siegenthaler for the degree restriction on resilient functions, and [Méaux, *Extended Resilience and Walsh-Support Constructions*](https://orbilu.uni.lu/handle/10993/68891) for related work on local Walsh-support modifications. The argument here uses a full-rank finite-field moment matrix to certify a minimum number of modifications, with an attaining construction for the first two degree drops. I make no claim of priority.
