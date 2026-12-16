@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 15](../solutions/partial/ROUND-15.md): ten candidates tested, one complete answer and nine restricted results. In particular, skip inverse-function projections for `CAR-13.6.19`, and do not retry single-coset switching for `CAR-13.3.15`.
+
 - `CAR-13.4.3`: rotation checkpoint. For symmetric sign values by input weight, fixing three coordinates leaves four binomial-weighted balance equations, indexed by the number of ones fixed. Their only affine solutions for $n>3$ are parity and its complement; excluding all other sign vectors for every $n$ remains unresolved here. [Canteaut and Videau, Proposition 10](https://www.rocq.inria.fr/secret/Anne.Canteaut/Publications/Canteaut_Videau05.pdf#page=6) already treats dimensions through 128, so a smaller enumeration is not progress.
 - `CAR-13.3.18`: the first derivative in a nonzero direction descends to the quotient by that direction. If every independent second derivative is balanced, each descended function is bent. Thus only odd dimensions are candidates. This does not settle existence in odd dimension; [Carlet et al.](https://doi.org/10.3934/amc.2017061) address further restrictions. Leave the item pending.
 
@@ -23,8 +25,7 @@ Start with an exact finite construction, formula, or small algebraic equivalence
 | 1 | `CAR-13.4.3` | Existence of nonaffine symmetric 3-resilient functions |
 | 2 | `CAR-13.3.18` | Existence above dimension three when all second derivatives in independent directions are balanced |
 | 3 | `CAR-13.4.4` | Monotonicity in input dimension of minimum nonzero weight under correlation immunity |
-| 4 | `CAR-13.7.6` | Nonquadratic bent functions affine on every intermediate Hamming slice |
-| 5 | `CAR-13.6.19` | Existence of differentially 6-uniform functions in the specified dimensions |
+| 4 | `CAR-13.6.19` | Existence of differentially 6-uniform functions in the specified dimensions |
 
 ## Structured constructions and bounds
 
@@ -32,21 +33,21 @@ Work within the exact parameter range; a small instance alone does not settle a 
 
 | Order | Source ID | Problem |
 |---:|---|---|
-| 6 | `CAR-13.2.1` | Minimum numerical degree for Boolean functions that depend on every input |
-| 7 | `CAR-13.3.5` | Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant |
-| 8 | `CAR-13.3.10` | Degree spectrum of positive partial-spread bent functions |
-| 9 | `CAR-13.3.19` | Nonquadratic bent members of the positive class C |
-| 10 | `CAR-13.5.3` | Hyper-nonlinearity bound for the indicator of the specified interval of field powers |
-| 11 | `CAR-13.5.5` | Maximum resiliency subject to optimal algebraic immunity |
-| 12 | `CAR-13.5.6` | Maximum nonlinearity subject to optimal algebraic immunity |
-| 13 | `CAR-13.6.2` | Existence of nonquadratic crooked functions |
-| 14 | `CAR-13.6.6` | Extending the specified APN binomials to trinomials or quadrinomials |
-| 15 | `CAR-13.6.12` | Odd-dimensional APN functions that are not componentwise APN |
-| 16 | `CAR-13.6.13` | Invariance of componentwise APN under inversion and CCZ equivalence |
-| 17 | `CAR-13.6.15` | Constructing EA-inequivalent APN functions with the same gamma function |
-| 18 | `CAR-13.6.20` | Dimension pairs attaining Nyberg's bound |
-| 19 | `CAR-13.7.9` | Minimum input dimension at specified immunity and resiliency |
-| 20 | `CAR-13.7.10` | Improve the algebraic immunity upper bound for resilient functions |
+| 5 | `CAR-13.2.1` | Minimum numerical degree for Boolean functions that depend on every input |
+| 6 | `CAR-13.3.5` | Smallest guaranteed dimension of an affine flat on which a bent or plateaued function is constant |
+| 7 | `CAR-13.3.10` | Degree spectrum of positive partial-spread bent functions |
+| 8 | `CAR-13.3.19` | Nonquadratic bent members of the positive class C |
+| 9 | `CAR-13.5.3` | Hyper-nonlinearity bound for the indicator of the specified interval of field powers |
+| 10 | `CAR-13.5.5` | Maximum resiliency subject to optimal algebraic immunity |
+| 11 | `CAR-13.5.6` | Maximum nonlinearity subject to optimal algebraic immunity |
+| 12 | `CAR-13.6.2` | Existence of nonquadratic crooked functions |
+| 13 | `CAR-13.6.6` | Extending the specified APN binomials to trinomials or quadrinomials |
+| 14 | `CAR-13.6.12` | Odd-dimensional APN functions that are not componentwise APN |
+| 15 | `CAR-13.6.13` | Invariance of componentwise APN under inversion and CCZ equivalence |
+| 16 | `CAR-13.6.15` | Constructing EA-inequivalent APN functions with the same gamma function |
+| 17 | `CAR-13.6.20` | Dimension pairs attaining Nyberg's bound |
+| 18 | `CAR-13.7.9` | Minimum input dimension at specified immunity and resiliency |
+| 19 | `CAR-13.7.10` | Improve the algebraic immunity upper bound for resilient functions |
 
 ## Open-ended families and classification
 
@@ -54,18 +55,18 @@ Prefer a specific lemma or a rigorous counterexample over a broad search.
 
 | Order | Source ID | Problem |
 |---:|---|---|
-| 21 | `CAR-13.2.7` | Optimal nonlinearity in odd dimension, including nine variables |
-| 22 | `CAR-13.2.8` | Optimal nonlinearity for balanced functions and Dobbertin's conjecture |
-| 23 | `CAR-13.2.9` | Better nonlinearity bounds for vectorial functions in the two specified dimension ranges |
-| 24 | `CAR-13.3.9` | Size of the partial-spread class and prevalence of its full-spread subclass |
-| 25 | `CAR-13.3.15` | Codes with Kerdock parameters outside the specified Reed–Muller equivalence class |
-| 26 | `CAR-13.3.17` | Hyper-bent functions outside the specified partial-spread EA class in more than four variables |
-| 27 | `CAR-13.6.1` | Can a square vectorial function in even dimension exceed the specified nonlinearity threshold? |
-| 28 | `CAR-13.6.4` | New APN power exponents or proof of completeness |
-| 29 | `CAR-13.6.9` | AB examples outside the CCZ classes of both power and quadratic functions |
-| 30 | `CAR-13.6.10` | Infinite APN and AB families outside the CCZ classes of both power and quadratic functions |
-| 31 | `CAR-13.6.16` | APN permutations in even dimension at least eight |
-| 32 | `CAR-13.6.18` | Classification of APN functions, extended Walsh spectra or nonlinearities |
+| 20 | `CAR-13.2.7` | Optimal nonlinearity in odd dimension, including nine variables |
+| 21 | `CAR-13.2.8` | Optimal nonlinearity for balanced functions and Dobbertin's conjecture |
+| 22 | `CAR-13.2.9` | Better nonlinearity bounds for vectorial functions in the two specified dimension ranges |
+| 23 | `CAR-13.3.9` | Size of the partial-spread class and prevalence of its full-spread subclass |
+| 24 | `CAR-13.3.15` | Codes with Kerdock parameters outside the specified Reed–Muller equivalence class |
+| 25 | `CAR-13.3.17` | Hyper-bent functions outside the specified partial-spread EA class in more than four variables |
+| 26 | `CAR-13.6.1` | Can a square vectorial function in even dimension exceed the specified nonlinearity threshold? |
+| 27 | `CAR-13.6.4` | New APN power exponents or proof of completeness |
+| 28 | `CAR-13.6.9` | AB examples outside the CCZ classes of both power and quadratic functions |
+| 29 | `CAR-13.6.10` | Infinite APN and AB families outside the CCZ classes of both power and quadratic functions |
+| 30 | `CAR-13.6.16` | APN permutations in even dimension at least eight |
+| 31 | `CAR-13.6.18` | Classification of APN functions, extended Walsh spectra or nonlinearities |
 
 ## Later: implementations and foundations
 
@@ -73,13 +74,13 @@ Review exact models, assumptions, and known barriers before attempting general r
 
 | Order | Source ID | Problem |
 |---:|---|---|
-| 33 | `CAR-13.7.2` | Uniform order n−1 threshold implementation of finite-field inversion |
-| 34 | `SIM15-06` | Near-quadratic parallel amortized space-time lower bound for scrypt |
-| 35 | `SIM15-04` | Interactive proofs for deterministic time-space computations with the specified resource bounds |
-| 36 | `SIM15-08` | Do statistical and perfect zero-knowledge classes coincide? |
-| 37 | `SIM15-01` | Derive one-way permutations from worst-case lattice hardness |
-| 38 | `SIM15-03` | Indistinguishability obfuscation from LWE alone |
-| 39 | `SIM15-07` | A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms |
+| 32 | `CAR-13.7.2` | Uniform order n−1 threshold implementation of finite-field inversion |
+| 33 | `SIM15-06` | Near-quadratic parallel amortized space-time lower bound for scrypt |
+| 34 | `SIM15-04` | Interactive proofs for deterministic time-space computations with the specified resource bounds |
+| 35 | `SIM15-08` | Do statistical and perfect zero-knowledge classes coincide? |
+| 36 | `SIM15-01` | Derive one-way permutations from worst-case lattice hardness |
+| 37 | `SIM15-03` | Indistinguishability obfuscation from LWE alone |
+| 38 | `SIM15-07` | A uniquely encoded noiseless trilinear map with plausibly hard discrete logarithms |
 
 ## Already answered
 
@@ -131,3 +132,4 @@ Not part of the active queue. See the [project proofs](../solutions/ours/README.
 | — | `CAR-13.7.1` | Classify functions admitting uniform higher-order threshold implementations |
 | — | `CAR-13.6.5` | Infinite families combining APN with low nonlinearity |
 | — | `CAR-13.6.17` | Constructions connecting APN or AB functions with perfect nonlinear functions |
+| — | `CAR-13.7.6` | Nonquadratic bent functions affine on every intermediate Hamming slice |
