@@ -7,8 +7,8 @@ My research catalog for mathematical cryptography and its connections with algeb
 |---|---:|
 | Total in scope | 83 |
 | ✅ Known answers (1 peer-reviewed, 1 public preprint) | 2 |
-| ✅ Project solutions | 43 |
-| 🔁 Partial or model-specific | 21 |
+| ✅ Project solutions | 44 |
+| 🔁 Partial or model-specific | 20 |
 | ⬜ To review or work on | 17 |
 <!-- /catalog-counts -->
 
@@ -103,8 +103,8 @@ The source IDs point to the original numbering. These are short descriptions; re
 60. ⬜ **APN permutations in even dimension at least eight.** `CAR-13.6.16`
 61. ✅ **Constructions connecting APN or AB functions with perfect nonlinear functions.** `CAR-13.6.17` · [Project proof](solutions/ours/CAR-13.6.17/README.md)
 62. 🔁 **Classification of APN functions, extended Walsh spectra or nonlinearities.** `CAR-13.6.18` · [Partial result](solutions/partial/CAR-13.6.18/README.md)
-63. 🔁 **Existence of differentially 6-uniform functions in the specified dimensions.** `CAR-13.6.19` · [Quadratic case](solutions/partial/Quadratic-differential-uniformity.md) · [Further restriction](solutions/partial/ROUND-15.md)
-64. 🔁 **Dimension pairs attaining Nyberg's bound.** `CAR-13.6.20` · [Quadratic case](solutions/partial/Quadratic-differential-uniformity.md) · [Further restriction](solutions/partial/ROUND-15.md)
+63. ✅ **Existence of differentially 6-uniform functions in the specified dimensions.** `CAR-13.6.19` · [Explicit (6,4) witness](solutions/ours/CAR-13.6.19/README.md) · [Further restriction](solutions/partial/ROUND-15.md)
+64. 🔁 **Dimension pairs attaining Nyberg's bound.** `CAR-13.6.20` · [Quadratic case](solutions/partial/Quadratic-differential-uniformity.md) · [Further restriction](solutions/partial/ROUND-15.md) · [Tightness at (6,4)](solutions/ours/CAR-13.6.19/README.md)
 65. ✅ **Infinite families of componentwise Walsh-uniform 4-uniform functions.** `CAR-13.6.21` · [Project proof](solutions/ours/CAR-13.6.21/README.md)
 66. ✅ **Classify APN maps given by pairs of equal-degree bivariate homogeneous polynomials.** `CAR-13.6.22` · [Project proof](solutions/ours/CAR-13.6.22/README.md)
 
