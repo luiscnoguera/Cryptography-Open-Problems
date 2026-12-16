@@ -94,7 +94,9 @@ In dimension three the indicator of one point, for instance \(x_1x_2x_3\), works
 
 I credit Claude Carlet and Serge Feukoua, [Three basic questions on Boolean functions](https://doi.org/10.3934/amc.2017061), for the prior second-order bent problem, derivative restrictions, and spectral antecedents. The quotient-bent reduction and Walsh-square restrictions also appear in the project's [previous partial work](../../partial/CAR-13.3.18/README.md). The proof here adds the mixed-product modulo-four character normalization and the top integer-coefficient valuation contradiction. This is a complete written proof, not a priority claim.
 
-The companion [exact checker](check.py) exhausts all 256 three-variable Boolean tables, confirms the 128 satisfying tables, and checks the normalization and coefficient identities on them. That finite check illustrates the boundary; the nonexistence in arbitrary dimension follows from the written argument, not enumeration. No Lean certificate for this theorem is claimed.
+The companion [exact checker](check.py) exhausts all 256 three-variable Boolean tables, confirms the 128 satisfying tables, and checks the normalization and coefficient identities on them. That finite check illustrates the boundary; it is not used for the dimension bound.
+
+The [Lean 4 formalization](../../../CryptoOpenProblems/SecondOrderBent.lean) proves `no_second_order_bent_above_three` for arbitrary dimensions and verifies the cubic witness in `second_order_bent_three`. The general proof checks the [Walsh identities and normalization](../../../CryptoOpenProblems/SecondOrderBentWalsh.lean), the [coefficient identities](../../../CryptoOpenProblems/SecondOrderBentCoefficients.lean), and the [2-adic valuation argument](../../../CryptoOpenProblems/SecondOrderBentCore.lean). It does not assume the spectral reduction or use truth-table enumeration to exclude higher dimensions. Run `lake build` from the repository root; the build prints the axioms of both public theorems.
 
 ## Further consequences
 
