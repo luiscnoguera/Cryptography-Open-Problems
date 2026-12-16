@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 43](../solutions/partial/ROUND-43.md): for every admissible 12-input parent of the degree-four-extension APN binomial, any nonzero binary-linear perturbation through the relative norm to the 64-element subfield destroys APNness (all six norm Frobenius monomials simultaneously). Other sparse supports and higher dimensions remain pending for CAR-13.6.6.
+
 - [CAR-13.3.3](../solutions/ours/CAR-13.3.3/README.md): a new project proof gives complete quadratic graph-slice rank criteria and counterexamples passing the earlier weight test. The first negative answer and the dimension-eight example remain credited to Feng, Jiang, Li, Li and Tang.
 
 - [CAR-13.6.15](../solutions/ours/CAR-13.6.15/README.md) is closed negatively in the arbitrary-input scope: the Gold cube has no EA-inequivalent mate in any dimension at least five. The existence of such mates for other inputs is not decided by this proof.
