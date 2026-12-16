@@ -21,7 +21,7 @@ symbols = {"unreviewed": "⬜", "partial": "🔁", "literature": "✅", "preprin
 assert all(symbol == symbols[ids[i]] for _, symbol, i in matches), "README status does not match"
 expected = {
     "Total in scope": len(ids),
-    "✅ Known answers": counts["literature"] + counts["preprint"],
+    "✅ Literature-only answers": counts["literature"] + counts["preprint"],
     "✅ Project solutions": counts["project"],
     "🔁 Partial or model-specific": counts["partial"],
     "⬜ To review or work on": counts["unreviewed"],
