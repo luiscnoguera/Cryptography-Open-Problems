@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 49](../solutions/partial/ROUND-49.md): all-dimension exclusion of nonaffine symmetric 3-resilient tables of degree at most 15 (finite integer check plus rigorous Fourier tail); exact rank obstructions to low-rank graph complements of the 15-variable Dobbertin permutation and inverse; two stronger ortho-derivative invariants fail to separate the sparse four-term candidates. Rotate; no numbered closure.
+
 - [Round 48](../solutions/partial/ROUND-48.md): the December 2026 revision of Cohn–de Laat–Leijenhorst excludes new codes at lengths 16 and 64 and reduces arbitrary candidates at lengths 256 and 1024 to complete real MUBs. A new derivative-support and cubic-incidence argument excludes nonquadratic completions retaining all but seven quadratic Kerdock cosets in every even dimension at least six. The original existence question is still open here.
 
 - [Round 47](../solutions/partial/ROUND-47.md): puncture rigidity for any two coordinates of a self-complementary Kerdock-parameter code in even dimension at least six, and for any affinely independent set of fewer than half the input dimension in a Reed–Muller-coset code. Reconstructs the missing Hamming cube via restricted Hadamard spectral gaps. No unrestricted closure of CAR-13.3.15.
