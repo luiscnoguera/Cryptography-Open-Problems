@@ -6,6 +6,8 @@ This is a provisional working order, from short, checkable mathematical attempts
 
 ## First pass
 
+- [Round 28](../solutions/partial/ROUND-28.md): explicit one-swap certificates attain the minimum dimensions 13 and 15 for resiliency one and immunities seven and eight (`CAR-13.7.9`). Full share-permutation symmetry is impossible for the nonlinear inversion lift (`CAR-13.7.2`), but the general eight-share case is not decided.
+
 - [Round 27](../solutions/partial/ROUND-27.md): twelve distinct items attempted. Exact certificates exclude second-order bent functions in dimension seven and show every APN map in dimension five is CAPN. Written bounds also exclude all quadratic bases from nonquadratic norm-lift searches, and give necessary conditions on symmetric resilient functions. No unrestricted catalog closure.
 
 - [Round 26](../solutions/partial/ROUND-26.md): `CAR-13.3.9` has an asymptotic count for the full-spread subclass in terms of labelled full spreads, by recovering the spread from almost every colouring; the proportion among all PS functions is not settled. `CAR-13.3.17` excludes counterexamples in dimensions 50, 54, 58, 74, 82 and 94 by iterative prime elimination. The general questions remain open in this catalog.
