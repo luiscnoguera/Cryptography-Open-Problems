@@ -53,3 +53,5 @@ Indeed the second difference is always zero, and all \(2^k\) values of \(t\) are
 | Vectorial nonlinearity | 112 | 98 |
 
 These agreement counts follow from \((256+\max |W|)/2\): the respective maximum absolute Walsh coefficients are 32 and 60. The two tables agree at just one of the 256 byte inputs. These are independently checkable differences in both **conformance** and **component metrics**. They are reasons to reject our table as a substitute for AES, but they do not show key recovery, message recovery, or tampering in any vendor's implementation. There is no basis here to recommend withdrawing standard AES.
+
+For a local export of the logical substitution, the [AES S-box verifier](../../tools/aes-sbox-check/README.md) checks exact equality of all 256 entries. It rejects some altered tables even when their differential spectrum is unchanged.
